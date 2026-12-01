@@ -80,7 +80,7 @@ export default function Contact() {
             <Phone className='text-[#e879f9] w-5 h-5 flex-shrink-0' />
             <div className='text-left'>
               <p className='text-xs text-gray-400'>Call Us</p>
-              <p className='text-sm font-semibold'>+977 9805261687</p>
+              <p className='text-sm font-semibold'>+977 9867525552</p>
             </div>
           </a>
         </div>
@@ -94,12 +94,12 @@ export default function Contact() {
               Project Demonstration Inquiry
             </h3>
             <div className='text-white space-y-1'>
-              <p className='text-base font-medium'>Bishal Lamichhane</p>
+              <p className='text-base font-medium'>Anil Bk</p>
               <a
-                href='tel:+9779864511097'
+                href='tel:+9779867525552'
                 className='text-[#e879f9] hover:text-[#e879f9]/80 transition-colors inline-block'
               >
-                9864511097
+                9867525552
               </a>
             </div>
           </div>
@@ -109,12 +109,12 @@ export default function Contact() {
               Robo Events Inquiry
             </h3>
             <div className='text-white space-y-1'>
-              <p className='text-base font-medium'>Ghanshyam Bhandari</p>
+              <p className='text-base font-medium'>Biplav Neupane</p>
               <a
-                href='tel:+9779864413534'
+                href='tel:+9779849859365'
                 className='text-[#e879f9] hover:text-[#e879f9]/80 transition-colors inline-block'
               >
-                9864413534
+                9849859365
               </a>
             </div>
           </div>

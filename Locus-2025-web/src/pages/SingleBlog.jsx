@@ -2,6 +2,7 @@ import { useParams, useNavigate, Link } from 'react-router-dom';
 import { FiClock, FiUser, FiArrowLeft, FiExternalLink } from 'react-icons/fi';
 import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
+import DOMPurify from 'dompurify';
 
 const SingleBlog = () => {
   const { slug } = useParams();
@@ -211,7 +212,7 @@ const SingleBlog = () => {
               prose-table:text-gray-300 prose-table:border-zinc-800
               prose-th:bg-zinc-800 prose-th:border-zinc-700 prose-th:p-3
               prose-td:border-zinc-700 prose-td:p-3"
-            dangerouslySetInnerHTML={{ __html: removeFirstImage(blog?.content) || '' }}
+            dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(removeFirstImage(blog?.content) || '' )}}
           />
         </article>
 

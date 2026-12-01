@@ -28,78 +28,78 @@
   ],
   "designTeamAlpha": [
     {
-      "name": "Ritesh",
+      "name": "Ritesh Jha",
       "designation": "Design Chief",
       "imageUrl": "assets/creative-teams/design-team-alpha/ritesh.jpg"
     },
     {
-      "name": "Aarohi",
+      "name": "Aarohi DC",
       "designation": "Design Team Alpha",
       "imageUrl": "assets/creative-teams/design-team-alpha/aarohi.jpg"
     },
     {
-      "name": "Saurav",
+      "name": "Saurav Khatri",
       "designation": "Design Team Alpha",
       "imageUrl": "assets/creative-teams/design-team-alpha/saurav.jpg"
     }
   ],
   "designTeamBeta": [
     {
-      "name": "Swarnim",
+      "name": "Swarnim Shrestha",
       "designation": "Design Chief",
       "imageUrl": "assets/creative-teams/design-team-beta/swarnim.png"
     },
     {
-      "name": "Angel",
+      "name": "Angel Dumaru",
       "designation": "Design Team Beta",
       "imageUrl": "assets/creative-teams/design-team-beta/angel.jpg"
     },
     {
-      "name": "Krish",
+      "name": "Krish Shrestha",
       "designation": "Design Team Beta",
       "imageUrl": "assets/creative-teams/design-team-beta/krish.JPG"
     },
     {
-      "name": "Bhumika",
+      "name": "Bhumika Chand",
       "designation": "Design Team Beta",
       "imageUrl": "assets/creative-teams/design-team-beta/bhumika.jpg"
     }
   ],
   "designTeamDelta": [
     {
-      "name": "Aliz",
+      "name": "Aliz Bhattarai",
       "designation": "Design Chief",
       "imageUrl": "assets/creative-teams/design-team-delta/aliz.jpg"
     },
     {
-      "name": "Shailaj",
+      "name": "Shailaj Bashyal",
       "designation": "Design Team Delta",
       "imageUrl": "assets/creative-teams/design-team-delta/shailaj.jpg"
     },
     {
-      "name": "Sujal",
+      "name": "Sujal Pant",
       "designation": "Design Team Delta",
       "imageUrl": "assets/creative-teams/design-team-delta/sujal.jpg"
     },
     {
-      "name": "Rakhi",
+      "name": "Rakhi Mahato",
       "designation": "Design Team Delta",
       "imageUrl": "assets/home/placeholder.svg"
     }
   ],
   "designTeamGamma": [
     {
-      "name": "Anup",
+      "name": "Anup Chaulagain",
       "designation": "Design Chief",
       "imageUrl": "assets/creative-teams/design-team-gamma/anup.jpeg"
     },
     {
-      "name": "Arya",
+      "name": "Arya Jha",
       "designation": "Design Team Gamma",
       "imageUrl": "assets/creative-teams/design-team-gamma/arya.jpg"
     },
     {
-      "name": "Bishleshan",
+      "name": "Bishleshan Paudel",
       "designation": "Design Team Gamma",
       "imageUrl": "assets/creative-teams/design-team-gamma/bishleshan.png"
     }

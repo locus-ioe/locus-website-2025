@@ -1,77 +1,82 @@
 [
   {
-    "name": "Rubika Bashyal",
+    "name": "Yojana Thapa",
     "designation": "Editor-in-Chief",
-    "imageUrl": "assets/zerone/zeroneteam/Rubika_Bashyal.jpg"
-  },
-  {
-    "name": "Arun Chandra Bhusal",
-    "designation": "Managing Editor",
-    "imageUrl": "assets/zerone/zeroneteam/Arun_Chandra_Bhusal.png"
+    "imageUrl": "assets/zerone/zeroneteam/Yojana.jpg"
   },
   {
     "name": "Raj Sujakhu",
+    "designation": "Editor-in-Chief",
+    "imageUrl": "assets/zerone/zeroneteam/Raj.JPG"
+  },
+  {
+    "name": "Samrat Manandhar",
     "designation": "Managing Editor",
-    "imageUrl": "assets/zerone/zeroneteam/RajSujakhu.jpg"
-  },
-  {
-    "name": "Braj Neupane",
-    "designation": "Magazine Designer",
-    "imageUrl": "assets/zerone/zeroneteam/Braj_Neupane.jpg"
-  },
-  {
-    "name": "Nijiya Maharjan",
-    "designation": "Design Chief",
-    "imageUrl": "assets/zerone/zeroneteam/Nijiya_Maharjan.jpeg"
-  },
-  {
-    "name": "Bibek Dhungana",
-    "designation": "Associate Editor",
-    "imageUrl": "assets/zerone/zeroneteam/Bibek_Dhungana.jpeg"
+    "imageUrl": "assets/zerone/zeroneteam/samrat.jpg"
   },
   {
     "name": "Sheshadri S. Bandyopadhyay",
-    "designation": "Tech Lead",
-    "imageUrl": "assets/zerone/zeroneteam/sheshadri.JPG" 
+    "designation": "Managing Editor",
+    "imageUrl": "assets/zerone/zeroneteam/Sheshadri.jpeg"
+  },
+  {
+    "name": "Aliz Bhattarai",
+    "designation": "Magazine Designer",
+    "imageUrl": "assets/zerone/zeroneteam/Aliz.png"
+  },
+  {
+    "name": "Mahendra Sharma",
+    "designation": "Magazine Designer",
+    "imageUrl": "assets/zerone/zeroneteam/Mahendra.png"
+  },
+  {
+    "name": "Nitesh Baniya",
+    "designation": "Design Chief",
+    "imageUrl": "assets/zerone/zeroneteam/nitesh.jpeg"
+  },
+  {
+    "name": "Prayusha Pokheral",
+    "designation": "Associate Editor",
+    "imageUrl": "assets/zerone/zeroneteam/Prayusha.jpg"
   },
   {
     "name": "Suparna Neupane",
-    "designation": "Editor",
-    "imageUrl": "assets/zerone/zeroneteam/Suparna_Neupane.jpeg"
+    "designation": "Tech Lead",
+    "imageUrl": "assets/zerone/zeroneteam/SuparnaNeupane.png"
   },
   {
-    "name": "Yojana Thapa",
+    "name": "Prasam Aryal",
     "designation": "Editor",
-    "imageUrl": "assets/zerone/zeroneteam/Yojana_Thapa.png"
+    "imageUrl": "assets/zerone/zeroneteam/Prasam.jpg"
   },
   {
-    "name": "Prashansa Shrestha",
-    "designation": "Event Coverage",
-    "imageUrl": "assets/zerone/zeroneteam/prashansa_shrestha.jpg"
+    "name": "Stuti Pantha",
+    "designation": "Editor",
+    "imageUrl": "assets/zerone/zeroneteam/Stuti.jpeg"
   },
   {
     "name": "Sanskriti Adhikari",
-    "designation": "Social Media",
+    "designation": "Event Coverage Head",
     "imageUrl": "assets/zerone/zeroneteam/Sanskriti_Adhikari.jpg"
   },
   {
-    "name": "Aashraya Neupane",
-    "designation": "Digital Media Designer",
-    "imageUrl": "assets/zerone/zeroneteam/aashraya_neupane.jpg"
+    "name": "Shreeya Acharya",
+    "designation": "Social Media Head",
+    "imageUrl": "assets/zerone/zeroneteam/Shreeya.jpeg"
   },
   {
-    "name": "Hritesh Rai",
-    "designation": "Interview",
-    "imageUrl": "assets/zerone/zeroneteam/hitesh_rai.jpg"
+    "name": "Grishma Sitaula",
+    "designation": "Interview Head",
+    "imageUrl": "assets/zerone/zeroneteam/Grishma.jpg"
   },
   {
-    "name": "Shraddha Pokharel",
-    "designation": "Interview",
-    "imageUrl": "assets/zerone/zeroneteam/shraddha_poharel.jpg"
+    "name": "Atharba Pal",
+    "designation": "Interview Head",
+    "imageUrl": "assets/zerone/zeroneteam/Atharba.jpg"
   },
   {
-    "name": "Bimala Sapkota",
-    "designation": "Fact Check",
-    "imageUrl": "assets/zerone/zeroneteam/Bimala_Sapkota.jpeg"
+    "name": "Prastav Pandey",
+    "designation": "Fact Check Head",
+    "imageUrl": "assets/zerone/zeroneteam/Prastav.jpg"
   }
 ]

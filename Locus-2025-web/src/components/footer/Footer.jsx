@@ -1,9 +1,11 @@
 import { Link } from "react-router-dom";
 import { Facebook, Instagram, Linkedin, Mail } from "lucide-react";
+import { FaTiktok } from "react-icons/fa6";
 
 const SOCIAL_LINKS = [
   { name: "Instagram", icon: Instagram, url: "https://www.instagram.com/locus_ioe/" },
   { name: "Facebook", icon: Facebook, url: "https://www.facebook.com/locus.ioe" },
+  { name: "TikTok", icon: FaTiktok, url: "https://www.tiktok.com/@locus_ioe?_r=1&_t=ZS-9BrLk1LMkiX" },
   { name: "LinkedIn", icon: Linkedin, url: "https://www.linkedin.com/company/locusioe/" },
 ];
 

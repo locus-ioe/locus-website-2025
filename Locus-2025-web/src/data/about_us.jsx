@@ -7,7 +7,7 @@ export const aboutUsHistory = [
   },
   {
     id: 2,
-    image: "/assets/about/group.jpg",
+    image: "/assets/about/BEST_PHOTO_.jpg",
     description:
       "The dedicated LOCUS Committee, composed of passionate students from Computer, Electronics and Electrical engineering departments, has worked tirelessly to bring this event to life. Their enthusiasm and innovative spirit are clear in every aspect of LOCUS 2027, making it a truly remarkable experience for everyone involved. From organizing workshops and competitions to preparing for the exhibition, the committee members have demonstrated exceptional dedication. Their efforts have not only created a platform for innovation but also fostered a sense of community among young technologists.",
   },

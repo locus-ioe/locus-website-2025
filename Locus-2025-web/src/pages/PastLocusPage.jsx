@@ -9,7 +9,25 @@ function PastLocusPage() {
       <VisitCounter pageName="About" />
     </div> */}
 
-      {/* Title and iframe for Locus 2024 */}
+      {/* Title and iframe for Locus 2026 */}
+      <div className='w-full max-w-4xl text-center'>
+        <h1 className='text-white text-[1.875rem] leading-[2.25rem] font-bold mb-4'>
+          <a
+            href='https://locus-2026-archive.vercel.app/'
+            target='_blank'
+            rel='noopener noreferrer'
+            className='hover:underline'
+          >
+            Locus 2026
+          </a>
+        </h1>
+        <iframe
+          src='https://locus-2026-archive.vercel.app/'
+          title='Locus 2026'
+          className='w-full h-[500px] border border-gray-300 rounded-md shadow-md'
+        ></iframe>
+      </div>
+
       {/* Title and iframe for Locus 2025 */}
       <div className='w-full max-w-4xl text-center'>
         <h1 className='text-white text-[1.875rem] leading-[2.25rem] font-bold mb-4'>

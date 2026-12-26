@@ -3,52 +3,66 @@
     {
       "name": "Ashish Pandey",
       "designation": "Lead",
-      "imageUrl": "assets/teams/ashish.jpg"
+      "imageUrl": "assets/teams/ashish.jpg",
+      "linkedin": "https://www.linkedin.com/in/ashish-pandey-715200266/"
     },
     {
       "name": "Milan Gyawali",
       "designation": "Vice Lead",
-      "imageUrl": "assets/teams/milan.jpg"
+      "imageUrl": "assets/teams/milan.jpg",
+      "linkedin": "https://www.linkedin.com/in/milan-gyawali-59a4b0294/"
+
     },
     {
       "name": "Darpan Giri",
       "designation": "Frontend Lead",
-      "imageUrl": "assets/teams/darpan.jpg"
+      "imageUrl": "assets/teams/darpan.jpg",
+      "linkedin":" https://www.linkedin.com/in/darpan-giri-3a1696302/"
+
     },
     {
       "name": "Aman Partel",
       "designation": "Backend Lead",
       "imageUrl": "assets/teams/aman.jpeg"
+
     },
     {
       "name": "Aayush Ojha",
       "designation": "DevOps Lead",
-      "imageUrl": "assets/teams/aayush.jpeg"
+      "imageUrl": "assets/teams/aayush.jpeg",
+      "linkedin": "https://www.linkedin.com/in/aayushojha01/"
+
     },
     {
       "name": "Ankit Pokhrel",
       "designation": "AI Lead",
-      "imageUrl": "assets/teams/ankit.jpg"
+      "imageUrl": "assets/teams/ankit.jpg",
+      "linkedin": "https://www.linkedin.com/in/ankitpokhrel/"
     },
     {
       "name": "Anil B.K.",
       "designation": "Advisor",
-      "imageUrl": "assets/committee27/anil.jpg"
+      "imageUrl": "assets/committee27/anil.jpg",
+      "linkedin":"https://www.linkedin.com/in/anilbk1/"
     },
     {
       "name": "Bali Kumar Wad",
       "designation": "Design Lead",
-      "imageUrl": "assets/teams/bali.jpg"
+      "imageUrl": "assets/teams/bali.jpg",
+      "linkedin": "https://www.linkedin.com/in/anilbk1/"
     },
     {
       "name": "Abhiyan Khanal",
       "designation": "Content and Education Lead",
-      "imageUrl": "assets/teams/abhiyan.jpg"
+      "imageUrl": "assets/teams/abhiyan.jpg",
+      "linkedin": "https://www.linkedin.com/in/abhiyan-khanal-4406b2248/"
     },
     {
       "name": "Aeva Acharya",
       "designation": "Advisor",
-      "imageUrl": "assets/committee27/aeva.jpg"
+      "imageUrl": "assets/committee27/aeva.jpg",
+      "linkedin": "https://www.linkedin.com/in/aevaacharya/"
+
     }
   ],
   "hackaWeekTeam": [

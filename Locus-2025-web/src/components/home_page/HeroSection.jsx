@@ -1,23 +1,10 @@
-import { useState, useEffect } from "react";
 import { MapPin, ArrowRight } from "lucide-react";
+import CountDown from "../CountDown";
 
 // Animations are now in index.css — no runtime style injection needed
 
 export default function HeroSection() {
-  const [daysRemaining, setDaysRemaining] = useState(null);
-
-  useEffect(() => {
-    const calculateDaysRemaining = () => {
-      const eventDate = new Date("2026-01-30");
-      const today = new Date();
-      today.setHours(0, 0, 0, 0);
-      eventDate.setHours(0, 0, 0, 0);
-      setDaysRemaining(Math.ceil((eventDate - today) / (1000 * 60 * 60 * 24)));
-    };
-    calculateDaysRemaining();
-    const interval = setInterval(calculateDaysRemaining, 1000 * 60 * 60 * 24);
-    return () => clearInterval(interval);
-  }, []);
+ 
 
   return (
     <main className='min-h-[100svh] flex flex-col items-center justify-center py-8 sm:py-12 relative overflow-hidden'>
@@ -40,14 +27,32 @@ export default function HeroSection() {
             </div>
           </div>
         </div>
+        <section className='w-full mb-8 sm:mb-10'>
+          <div className='flex items-center justify-center gap-3 sm:gap-4 mb-3 sm:mb-5'>
+            <span className='h-px w-8 sm:w-16 bg-gradient-to-r from-transparent to-[#8d2b8f]' />
+            <h2 className='text-sm sm:text-lg md:text-xl font-semibold tracking-[0.28em] text-[#f0bbf3]'>TIME TO GO</h2>
+            <span className='h-px w-8 sm:w-16 bg-gradient-to-l from-transparent to-[#8d2b8f]' />
+          </div>
+          <CountDown />
+        </section>
         <div className='w-full'>
-          {daysRemaining !== null && daysRemaining > 0 && <div className='mb-3 sm:mb-4 md:mb-6 slide-in' style={{ animationDelay: "0.35s" }}><div className='inline-flex items-center gap-2 px-3 sm:px-4 md:px-6 py-2 sm:py-2.5 md:py-3 rounded-full bg-gradient-to-r from-[#8d2b8f]/25 to-[#500e5d]/30 border border-[#a83bb0]/45 backdrop-blur-sm shadow-[0_0_24px_rgba(141,43,143,0.25)]'><div className='w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#df7fe6] animate-pulse' /><span className='text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-white'><span className='text-[#df7fe6]'>{daysRemaining}</span> {daysRemaining === 1 ? "day" : "days"} to go</span></div></div>}
           <h2 className='text-gray-200 mb-4 sm:mb-6 md:mb-8 text-base sm:text-xl md:text-2xl lg:text-3xl tracking-widest font-light slide-in' style={{ animationDelay: "0.4s" }}>MARK YOUR CALENDAR</h2>
-          <div className='max-w-md mx-auto slide-in' style={{ animationDelay: "0.5s" }}>
-            <div className='rounded-xl border border-[#8d2b8f]/30 bg-[#14061a]/85 backdrop-blur-sm px-6 py-5 shadow-[0_12px_28px_rgba(20,3,26,0.38)]'>
-              <div className='text-xs sm:text-sm font-medium uppercase tracking-wider text-[#df7fe6]'>Event Dates</div>
-              <div className='text-2xl sm:text-3xl md:text-4xl font-bold text-white mt-1'>Releasing Soon</div>
-            </div>
+          <div className='grid grid-cols-3 gap-1.5 sm:gap-5 max-w-2xl mx-auto slide-in' style={{ animationDelay: "0.5s" }}>
+            {[
+              { bs: 21, ad: "Feb 4, 2027" },
+              { bs: 22, ad: "Feb 5, 2027" },
+              { bs: 23, ad: "Feb 6, 2027" },
+            ].map(({ bs, ad }, i) => (
+              <div
+                key={bs}
+                className='min-w-0 rounded-xl border border-[#8d2b8f]/40 bg-[#14061a]/85 backdrop-blur-sm px-1.5 py-3 sm:px-2 sm:py-5 transition-all duration-200 ease-out hover:-translate-y-px hover:border-[#a64daf] hover:shadow-[0_3px_8px_rgba(223,127,230,0.08)] active:scale-[0.99]'
+              >
+                <div className='text-[11px] sm:text-base font-semibold uppercase tracking-wider text-[#df7fe6]'>Magh</div>
+                <div className='text-3xl sm:text-6xl font-bold text-white my-1'>{bs}</div>
+                <div className='hidden sm:block text-sm font-semibold text-gray-400'>{ad}</div>
+                <div className='text-[10px] sm:text-sm uppercase text-gray-500 mt-1'>Day {i + 1}</div>
+              </div>
+            ))}
           </div>
         </div>
       </div>

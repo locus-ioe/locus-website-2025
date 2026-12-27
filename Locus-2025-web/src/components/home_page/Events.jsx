@@ -9,7 +9,7 @@ export default function Events() {
   return (
     <div className="w-full max-w-5xl mx-auto px-4">
       <div className="text-center mt-12 md:mt-20"> 
-        <h1 className="text-fuchsia-300 text-5xl md:text-7xl mb-10 md:mb-16">LOCUS Events</h1>
+        <h1 className="text-fuchsia-300 text-3xl sm:text-4xl md:text-6xl lg:text-7xl mb-8 sm:mb-10 md:mb-16">LOCUS Events</h1>
         <EventsListSection numEventsToShow={numEventsToShow} />
 
         <Link

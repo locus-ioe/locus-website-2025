@@ -25,7 +25,7 @@ export const eventsData = [
     },
 
     event_type: {
-      status: "Closed",
+      status: "Opened",
       mode: "Offline",
       category: "Workshop",
     },
@@ -51,7 +51,7 @@ export const eventsData = [
       "Registration Deadline: 2nd January, 2027\n" +
       "Coordinator: Ram Kumar Kushwaha",
 
-    registration_link: "bit.ly__hardwarefellowship",
+    registration_link: "https://bit.ly/__hardwarefellowship",
 
     sponsoredby: [],
   },
@@ -162,7 +162,7 @@ export const eventsData = [
     },
     event_type:
     {
-      status: "Closed",
+      status: "Opened",
       mode: "Online",
       category: "Event"
     },
@@ -200,7 +200,7 @@ export const eventsData = [
        button_text: "Join Now"
        },
     event_type: {
-       status: "Closed",
+       status: "Opened",
        mode: "Online", 
        category: "Event" 
       },
@@ -229,7 +229,7 @@ export const eventsData = [
       deadline: "15th January, 2027",
     },
     event_type: { 
-      status: "Closed",
+      status: "Opened",
        mode: "Offline",
         category: "Competition"
        },
@@ -258,7 +258,7 @@ export const eventsData = [
        button_text: "Register Now"
        },
     event_type: { 
-      status: "Closed",
+      status: "Opened",
        mode: "Offline",
         category: "Competition"
        },
@@ -341,69 +341,69 @@ export const eventsData = [
   //   ],
   // },
 
-  {
-    id: 6,
-    title: "GIRLS LOCUS CUP",
-    date_and_time: {
-      start_date: "13th Poush, 2082",
-      end_date: "15th Poush, 2082",
-      time: "Morning Shift: 7:30 AM - 9:30 AM, Evening Shift: 4:00 PM - 6:00 PM and 5:00 PM - 7:00 PM",
-    },
-    imgSrc: "/assets/events/girlslocuscup.png",
-    registration: {
-      fee: 0,
-      button_text: "Register Free",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "Event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 10,000",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Kashish Bataju",
-        phone: "9817172888",
-      },
-      {
-        name: "Roshni Poudel",
-        phone: "9841181571",
-      },
-    ],
-    description:
-      "The Girls Futsal Tournament is an engaging sports event promoting teamwork, competition, and physical fitness. Held at Pulchowk Campus, this four-day event features exciting matches designed for female players to showcase their skills and passion for football.\n\n" +
-      "Event Highlights:\n" +
-      "• Morning and evening shifts to accommodate participants\n" +
-      "• A fun and inclusive environment for players\n" +
-      "• A chance to connect and compete with other teams\n\n" +
-      "The tournament is free for all participants, fostering a spirit of community and active engagement in sports. Players can look forward to a memorable experience on the field, cheered on by enthusiastic supporters.",
-    rules:
-      "1. Teams must arrive 15 minutes before their scheduled matches.\n" +
-      "2. Players are responsible for their equipment.\n" +
-      "3. Teams should adhere to fair play and sportsmanship.\n" +
-      "4. The organizing committee reserves the right to make final decisions on disputes.\n" +
-      "5. Matches will be conducted according to standard futsal rules.",
-    registration_link: "https://bit.ly/GirlsFutsal2025",
-    sponsoredby: [
-      {
-        name: "Mirai Global",
-        image: miraiglobal,
-      },
-    ],
-  },
+  //{
+  //   id: 6,
+  //   title: "GIRLS LOCUS CUP",
+  //   date_and_time: {
+  //     start_date: "13th Poush, 2082",
+  //     end_date: "15th Poush, 2082",
+  //     time: "Morning Shift: 7:30 AM - 9:30 AM, Evening Shift: 4:00 PM - 6:00 PM and 5:00 PM - 7:00 PM",
+  //   },
+  //   imgSrc: "/assets/events/girlslocuscup.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Free",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 10,000",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Kashish Bataju",
+  //       phone: "9817172888",
+  //     },
+  //     {
+  //       name: "Roshni Poudel",
+  //       phone: "9841181571",
+  //     },
+  //   ],
+  //   description:
+  //     "The Girls Futsal Tournament is an engaging sports event promoting teamwork, competition, and physical fitness. Held at Pulchowk Campus, this four-day event features exciting matches designed for female players to showcase their skills and passion for football.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Morning and evening shifts to accommodate participants\n" +
+  //     "• A fun and inclusive environment for players\n" +
+  //     "• A chance to connect and compete with other teams\n\n" +
+  //     "The tournament is free for all participants, fostering a spirit of community and active engagement in sports. Players can look forward to a memorable experience on the field, cheered on by enthusiastic supporters.",
+  //   rules:
+  //     "1. Teams must arrive 15 minutes before their scheduled matches.\n" +
+  //     "2. Players are responsible for their equipment.\n" +
+  //     "3. Teams should adhere to fair play and sportsmanship.\n" +
+  //     "4. The organizing committee reserves the right to make final decisions on disputes.\n" +
+  //     "5. Matches will be conducted according to standard futsal rules.",
+  //   registration_link: "https://bit.ly/GirlsFutsal2025",
+  //   sponsoredby: [
+  //     {
+  //       name: "Mirai Global",
+  //       image: miraiglobal,
+  //     },
+  //   ],
+  // },
 
   {
     id: 7,
     title: "HACK-A-WEEK",
     date_and_time: {
-      start_date: "Poush 17th, 2082",
-      end_date: "Poush 23nd, 2082",
+      start_date: "21 December, 2026",
+      end_date: "27 December, 2026",
       time: "TBA",
     },
-    imgSrc: "/assets/events/hackaweek.png",
+    imgSrc: "/assets/events/hack_a_week.jpg",
     registration: {
       fee: "300 per person",
       button_text: "Closed",
@@ -419,12 +419,12 @@ export const eventsData = [
     },
     contacts: [
       {
-        name: "Sadhana Panthi",
-        phone: "9749847424",
+        name: "Aeva Acharya",
+        phone: "9840113264",
       },
       {
-        name: "Bishal Lamichhane",
-        phone: "9864511097",
+        name: "Anil BK",
+        phone: "9867525552",
       },
     ],
     description:
@@ -448,121 +448,121 @@ export const eventsData = [
     ],
   },
 
-  {
-    id: 1,
-    title: "CODE-JAM",
-    date_and_time: {
-      start_date: "TBA",
-      // end_date: "Poush 26, 2082",
-      time: "TBA"
-    },
-    imgSrc: "/assets/events/codejam.png",
-    registration: {
-      fee: 0,
-      button_text: "Register Free/-",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Online",
-      category: "Event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 50,000",
-      popularChoicePrize: "Rs 4,500",
-    },
-    contacts: [
-      {
-        name: "Nissan Subedi",
-        phone: "9824015856",
-      },
-      {
-        name: "Sudip Kazi Basnet",
-        phone: "9841587481",
-      },
-    ],
-    description:
-      "CodeJam, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival, designed to bring together developers and programmers for a competitive and innovative challenge. " +
-      "It is a platform where students dive into the art of problem-solving, algorithm design, and efficient coding.\n\n" +
-      "The event involves a series of proceedings where technique and algorithm are used to evaluate the participant's expertise. Participants will tackle algorithmic challenges covering various domains such as:\n" +
-      "• Graph theory\n" +
-      "• Number theory\n" +
-      "• Dynamic programming\n" +
-      "• And more, with varying levels of difficulty\n\n" +
-      "Why join?\n" +
-      "• Sharpen your analytical skills and enhance programming proficiency\n" +
-      "• Experience the thrill of competitive coding\n" +
-      "• Encourage algorithmic thinking and problem solving\n" +
-      "• Get a chance to bring your skill to grow and prosper personally\n" +
-      "• Compete for exciting prizes",
-    rules:
-      "1. Competition Levels: The event has two levels for fair competition: Beginners (mainly for 1st and 2nd year students) and Advanced (for 3rd and 4th year students, and graduates are welcome)\n" +
-      "2. Beginners' Task: Solve the problem in the allocated time; time and space complexity will not be taken into account\n" +
-      "3. Advanced Task: Solve the problem in the allocated time constraint; Time and space complexity will be taken into account\n" +
-      "4. Format: The competition will be conducted online using platforms such as VJudge\n" +
-      "5. Scoring: Participants are ranked based on the number of correct solutions and the time taken to submit them\n" +
-      "6. Evaluation: VJudge will automatically evaluate submissions and check for correctness and plagiarism\n" +
-      "7. Penalties: Negative marking will be applied for wrong submissions",
-    sponsoredby: [
-      {
-        name: "LOGPOINT",
-        image: logpoint,
-      },
-    ],
-  },
+  // {
+  //   id: 1,
+  //   title: "CODE-JAM",
+  //   date_and_time: {
+  //     start_date: "TBA",
+  //     // end_date: "Poush 26, 2082",
+  //     time: "TBA"
+  //   },
+  //   imgSrc: "/assets/events/codejam.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Free/-",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Online",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 50,000",
+  //     popularChoicePrize: "Rs 4,500",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Nissan Subedi",
+  //       phone: "9824015856",
+  //     },
+  //     {
+  //       name: "Sudip Kazi Basnet",
+  //       phone: "9841587481",
+  //     },
+  //   ],
+  //   description:
+  //     "CodeJam, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival, designed to bring together developers and programmers for a competitive and innovative challenge. " +
+  //     "It is a platform where students dive into the art of problem-solving, algorithm design, and efficient coding.\n\n" +
+  //     "The event involves a series of proceedings where technique and algorithm are used to evaluate the participant's expertise. Participants will tackle algorithmic challenges covering various domains such as:\n" +
+  //     "• Graph theory\n" +
+  //     "• Number theory\n" +
+  //     "• Dynamic programming\n" +
+  //     "• And more, with varying levels of difficulty\n\n" +
+  //     "Why join?\n" +
+  //     "• Sharpen your analytical skills and enhance programming proficiency\n" +
+  //     "• Experience the thrill of competitive coding\n" +
+  //     "• Encourage algorithmic thinking and problem solving\n" +
+  //     "• Get a chance to bring your skill to grow and prosper personally\n" +
+  //     "• Compete for exciting prizes",
+  //   rules:
+  //     "1. Competition Levels: The event has two levels for fair competition: Beginners (mainly for 1st and 2nd year students) and Advanced (for 3rd and 4th year students, and graduates are welcome)\n" +
+  //     "2. Beginners' Task: Solve the problem in the allocated time; time and space complexity will not be taken into account\n" +
+  //     "3. Advanced Task: Solve the problem in the allocated time constraint; Time and space complexity will be taken into account\n" +
+  //     "4. Format: The competition will be conducted online using platforms such as VJudge\n" +
+  //     "5. Scoring: Participants are ranked based on the number of correct solutions and the time taken to submit them\n" +
+  //     "6. Evaluation: VJudge will automatically evaluate submissions and check for correctness and plagiarism\n" +
+  //     "7. Penalties: Negative marking will be applied for wrong submissions",
+  //   sponsoredby: [
+  //     {
+  //       name: "LOGPOINT",
+  //       image: logpoint,
+  //     },
+  //   ],
+  // },
 
-  {
-    id: 2,
-    title: "GIRLS-TO-CODE",
-    date_and_time: {
-      start_date: "Poush 26th, 2082",
-      end_date: "Poush 27th, 2082",
-      time: "10:00 AM - 4:00 PM",
-    },
-    imgSrc: "/assets/events/girlstocode.png",
-    registration: {
-      fee: 0,
-      button_text: "Apply Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "Training Program",
-    },
-    prize: {
-      prizePool: "",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Anisha Paudel",
-        phone: "9860123456",
-      },
-      {
-        name: "Ritika Lama",
-        phone: "9812348912",
-      },
-    ],
-    description:
-      "GIRLS-TO-CODE is an empowering initiative designed to introduce girls to the world of programming. This beginner-friendly program helps participants build confidence and develop foundational tech skills. The curriculum includes:\n\n" +
-      "• Programming basics (Python/JavaScript)\n" +
-      "• Web development fundamentals\n" +
-      "• Problem-solving through coding exercises\n" +
-      "• Introduction to UI/UX design\n" +
-      "• Mentorship sessions with women in tech\n\n" +
-      "What participants gain:\n" +
-      "• A supportive learning environment\n" +
-      "• Hands-on mini-projects\n" +
-      "• Guidance from experienced mentors\n" +
-      "• Peer networking opportunities\n" +
-      "• Certification upon completion",
-    rules:
-      "1. Only female participants are eligible\n" +
-      "2. Basic computer knowledge recommended but not required\n" +
-      "3. Participants must attend at least 80% of sessions\n" +
-      "4. Bring your own laptop\n" +
-      "5. Maintain respectful and inclusive behavior",
-    sponsoredby: [],
-  },
+  // {
+  //   id: 2,
+  //   title: "GIRLS-TO-CODE",
+  //   date_and_time: {
+  //     start_date: "Poush 26th, 2082",
+  //     end_date: "Poush 27th, 2082",
+  //     time: "10:00 AM - 4:00 PM",
+  //   },
+  //   imgSrc: "/assets/events/girlstocode.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Apply Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "Training Program",
+  //   },
+  //   prize: {
+  //     prizePool: "",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Anisha Paudel",
+  //       phone: "9860123456",
+  //     },
+  //     {
+  //       name: "Ritika Lama",
+  //       phone: "9812348912",
+  //     },
+  //   ],
+  //   description:
+  //     "GIRLS-TO-CODE is an empowering initiative designed to introduce girls to the world of programming. This beginner-friendly program helps participants build confidence and develop foundational tech skills. The curriculum includes:\n\n" +
+  //     "• Programming basics (Python/JavaScript)\n" +
+  //     "• Web development fundamentals\n" +
+  //     "• Problem-solving through coding exercises\n" +
+  //     "• Introduction to UI/UX design\n" +
+  //     "• Mentorship sessions with women in tech\n\n" +
+  //     "What participants gain:\n" +
+  //     "• A supportive learning environment\n" +
+  //     "• Hands-on mini-projects\n" +
+  //     "• Guidance from experienced mentors\n" +
+  //     "• Peer networking opportunities\n" +
+  //     "• Certification upon completion",
+  //   rules:
+  //     "1. Only female participants are eligible\n" +
+  //     "2. Basic computer knowledge recommended but not required\n" +
+  //     "3. Participants must attend at least 80% of sessions\n" +
+  //     "4. Bring your own laptop\n" +
+  //     "5. Maintain respectful and inclusive behavior",
+  //   sponsoredby: [],
+  // },
 
   // {
   //   id: 2,
@@ -790,45 +790,45 @@ export const eventsData = [
   //     "https://docs.google.com/forms/d/1Ec1v19OcbV5u9AW_ZVGcNshDWRRqc-RoX_Y1DQ0Irus/edit",
   // },
 
-  {
-    id: 8,
-    title: "Walkathon",
-    date_and_time: {
-      start_date: "2082-10-10",
-      end_date: "2082-10-15",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/walkathon.png",
-    registration: {
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Starting Soon",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Nishanta Subedi",
-        phone: "9824015856",
-      }
-    ],
-    description:
-      "The LOCUS Walkathon is a one-day awareness event organized prior to the LOCUS Exhibition to promote innovation, technology, and student creativity. This peaceful rally brings together students and tech enthusiasts to spread awareness about the upcoming LOCUS 2026 Exhibition and its vision for Nepal’s technological future.\n\n" +
-      "Event Highlights:\n" +
-      "• Peaceful awareness walk led by students and technology enthusiasts\n" +
-      "• Promotion of the LOCUS 2026 Exhibition and its core theme\n" +
-      "• Public engagement across key areas of the city\n\n" +
-      "The Walkathon will be held on Magh 10 as part of the pre-exhibition activities of LOCUS 2026. The time schedule and route of the walkathon will be finalized and announced soon. This event reflects LOCUS’s commitment to public outreach, innovation awareness, and responsible student-led initiatives.",
-    registration_link:
-      "https://forms.gle/dimud2cgpX3CDcik9",
-    sponsoredby: [
-    ],
-  },
+  // {
+  //   id: 8,
+  //   title: "Walkathon",
+  //   date_and_time: {
+  //     start_date: "2082-10-10",
+  //     end_date: "2082-10-15",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/walkathon.png",
+  //   registration: {
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Starting Soon",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Nishanta Subedi",
+  //       phone: "9824015856",
+  //     }
+  //   ],
+  //   description:
+  //     "The LOCUS Walkathon is a one-day awareness event organized prior to the LOCUS Exhibition to promote innovation, technology, and student creativity. This peaceful rally brings together students and tech enthusiasts to spread awareness about the upcoming LOCUS 2026 Exhibition and its vision for Nepal’s technological future.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Peaceful awareness walk led by students and technology enthusiasts\n" +
+  //     "• Promotion of the LOCUS 2026 Exhibition and its core theme\n" +
+  //     "• Public engagement across key areas of the city\n\n" +
+  //     "The Walkathon will be held on Magh 10 as part of the pre-exhibition activities of LOCUS 2026. The time schedule and route of the walkathon will be finalized and announced soon. This event reflects LOCUS’s commitment to public outreach, innovation awareness, and responsible student-led initiatives.",
+  //   registration_link:
+  //     "https://forms.gle/dimud2cgpX3CDcik9",
+  //   sponsoredby: [
+  //   ],
+  // },
 
 //   {
 //     id: 8,

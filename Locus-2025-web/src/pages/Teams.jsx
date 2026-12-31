@@ -137,7 +137,7 @@ function Teams() {
             <span className='text-[#e879f9]'>Neural AI Hack a Week</span>
             <span className='text-white'> Organizers</span>
           </h2>
-          <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 justify-items-center'>
+          <div className='grid grid-cols-1 sm:grid-cols-2 gap-6 justify-items-center max-w-2xl mx-auto'>
             {hackaWeekTeam.map((person, index) => (
               <ProfileCard
                 key={index}

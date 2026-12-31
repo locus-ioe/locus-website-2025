@@ -6,23 +6,120 @@ const nativesplug = "/assets/sponsors/nativeslogo.png";
 
 
 export const eventsData = [
+
   {
     id: 4,
     title: "HARDWARE-FELLOWSHIP",
+
     date_and_time: {
-      start_date: "Poush 20, 2082",
-      end_date: "Poush 26, 2082",
-      time: "7:30 AM – 9:15 AM | 4:00 PM – 5:45 PM",
+      start_date: "January 4, 2027",
+      end_date: "January 10, 2027",
+      time: "Morning Shift: 7:00 AM – 9:00 AM | Evening Shift: 4:00 PM – 6:00 PM",
     },
-    imgSrc: "/assets/events/hardwarefellowship.png",
+
+    imgSrc: "/assets/events/hardwarefellowship-2027.png",
+
     registration: {
-      fee: 850,
-      button_text: "Register 850/-",
+      fee: 800,
+      button_text: "Register Now",
+    },
+
+    event_type: {
+      status: "Opened",
+      mode: "Offline",
+      category: "Workshop",
+    },
+
+    prize: {
+      prizePool: "",
+      popularChoicePrize: "",
+    },
+
+    contacts: [
+      {
+        name: "Ram Kumar Kushwaha (Hardware Coordinator)",
+        phone: "9809252824",
+      },
+    ],
+
+    description:
+      "Hardware Fellowship organized by the Robotics Club, Tribhuvan University, Pulchowk Campus, as part of LOCUS 2027.",
+
+    info:
+      "Venue: Pulchowk Campus, Lalitpur\n" +
+      "Registration Fee: NPR 800/- per person\n" +
+      "Registration Deadline: 2nd January, 2027\n" +
+      "Coordinator: Ram Kumar Kushwaha",
+
+    registration_link: "https://bit.ly/__hardwarefellowship",
+
+    sponsoredby: [],
+  },
+
+  {
+    id: 6,
+    title: "LOCUS CUP 2027",
+    date_and_time: {
+      start_date: "TBA",
+      end_date: "TBA",
+      time: "TBA",
+    },
+    imgSrc: "/assets/events/locuscup2027.png",
+    registration: {
+      fee: "Girls: Free | Boys: Rs. 500",
+      button_text: "Registration Now",
+      deadline: "13th Poush, 2083",
     },
     event_type: {
       status: "Closed",
       mode: "Offline",
-      category: "Workshop",
+      category: "Event",
+    },
+    prize: {
+      prizePool: "Prizepool : TBA",
+      popularChoicePrize: "",
+    },
+    contacts: [
+      {
+        name: "Abiral Panta",
+        phone: "9761890240",
+      },
+    ],
+    description:
+      "LOCUS Cup 2027 is a football tournament held as part of LOCUS 2027, the 23rd National Technological Festival. Registration is open to both boys and girls.\n\n" +
+      "Event Highlights:\n" +
+      "• Open to both boys and girls\n" +
+      "• Free entry for girls, Rs. 500 for boys\n" +
+      "• A chance to connect and compete with other players\n\n" +
+      "For more information, contact the organizer or visit locus.com.np.",
+    rules:
+      "1. Teams must arrive 15 minutes before their scheduled matches.\n" +
+      "2. Players are responsible for their equipment.\n" +
+      "3. Teams should adhere to fair play and sportsmanship.\n" +
+      "4. The organizing committee reserves the right to make final decisions on disputes.\n" +
+      "5. Matches will be conducted according to standard futsal rules.",
+    registration_link: "https://bit.ly/locus_cup_2027",
+    sponsoredby: [],
+  },
+
+  {
+    id: 7,
+    title: "FLASHMOB",
+    date_and_time: {
+      start_date: "21st Magh, 2083",
+      end_date: "23rd Magh, 2083",
+      time: "TBA",
+    },
+    imgSrc: "/assets/events/flashmob.png",
+    registration: {
+      fee: "TBA",
+      button_text: "Register Now",
+      deadline: "27th December, 2026",
+    },
+    event_type: {
+      status: "Closed",
+      mode: "Offline",
+      category: "Event",
     },
     prize: {
       prizePool: "",
@@ -30,159 +127,283 @@ export const eventsData = [
     },
     contacts: [
       {
-        name: "Aashutosh Pandey",
-        phone: "9804875975",
+        name: "Sachita Aryal",
+        phone: "9869777669",
       },
       {
-        name: "Ashim Sapkota",
-        phone: "9846567535",
+        name: "Sangam Ghimire",
+        phone: "9746421910",
       },
     ],
     description:
-      "The Hardware Fellowship by LOCUS provides an intensive hands-on experience in electronics and hardware fundamentals.\n\n" +
-      "Program Highlights:\n" +
-      "• Electronics fundamentals and practical applications\n" +
-      "• Microcontroller programming (Arduino)\n" +
-      "• Sensor integration and control systems\n" +
-      "• Autonomous bot development\n" +
-      "• Project-based learning approach\n\n" +
-      "This initiative bridges the gap between theoretical knowledge and practical application, fostering creativity, teamwork, and innovation among students. Participants gain hands-on experience in building circuits, working with microcontrollers, and developing real-world projects.\n\n" +
-      "The fellowship creates a collaborative environment where students can learn, experiment, and grow their technical skills under expert guidance.",
-    rules:
-      "1. Mandatory attendance for all sessions\n" +
-      "2. Basic electronics knowledge preferred\n" +
-      "3. Personal laptop required\n" +
-      "4. Active participation in project work\n" +
-      "5. Safety protocols must be followed in labs\n" +
-      "6. Team collaboration is encouraged",
-    registration_link: "https://forms.gle/w7wFFwZEkEUEkQKN6",
-    sponsoredby: [
-    ],
+      "Bring the energy. Make the moment. LOCUS 2027, the 23rd National Technological Festival, is calling for flashmob participants. The exhibition takes place on Magh 21, 22 and 23 at Dronacharya Ground, Pulchowk Campus.\n\n" +
+      "Event Highlights:\n" +
+      "• Perform as part of a flashmob at LOCUS 2027\n" +
+      "• Three days: Magh 21, 22 and 23\n" +
+      "• Venue: Dronacharya Ground, Pulchowk Campus",
+    rules: "",
+    registration_link: "https://bit.ly/locus_flashmob",
+    sponsoredby: [],
   },
 
   {
     id: 3,
-    title: "CYBER SHIELD",
+    title: "15 DAYS OF LEARNING",
     date_and_time: {
-      start_date: "Poush 24, 2082",
-      end_date: "Poush 28, 2082",
-      time: "8:00 AM - 10:00 AM | 3:00 PM - 5:00 PM"
+      start_date: "January 8, 2027",
+      end_date: "January 22, 2027",
+      time: "All",
     },
-    imgSrc: "/assets/events/cybershield.png",
+    imgSrc: "/assets/events/nativesPlugFinal.png",
     registration: {
       fee: 0,
-      button_text: "Register Now/-",
+      button_text: "Register Now",
+      deadline: "6th January, 2027",
     },
-    event_type: {
-      status: "Closed",
+    event_type:
+    {
+      status: "Opened",
       mode: "Online",
-      category: "Event",
+      category: "Event"
     },
     prize: {
-      prizePool: "Venue : Embark College",
+      prizePool: "Prizes: Vouchers up to Rs. 500, Certificates, T-shirts and Stickers",
+      popularChoicePrize: "",
     },
-    contacts: [
-      {
-        name: "Aashish Karki",
-        phone: "9862021531",
-      },
-      {
-        name: "Andis Paudel",
-        phone: "9862709753",
-      },
-    ],
+    contacts: [{
+      name: "Sachita Aryal",
+      phone: "9869777669"
+    }],
     description:
-      "CyberShield, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival." +
-      "It is a newly introduced, 4-day intensive workshop designed as a platform for students to gain practical exposure to cybersecurity, ethical hacking, and defensive security practices." +
-      "The event aims to introduce university students to the real-world cybersecurity landscape through concept-driven and hands-on learning. Participants will understand how cyber attacks occur, how organizations defend against them, and how security teams operate in practice by covering topics like:" +
-      "• Cybersecurity fundamentals, CIA Triad, threat vs vulnerability vs risk, and security domains\n" +
-      "• Types of cyber attacks, malware, phishing, social engineering, and the MITRE ATT&CK framework\n" +
-      "• Network scanning, reconnaissance, attack surface identification, and common network vulnerabilities\n" +
-      "• OWASP Top 10 web vulnerabilities, basic web exploitation, and secure coding principles.\n\n",
-    whyJoin:
-      "• Gain hands-on experience with real-world cybersecurity tools and labs\n" +
-      "• Learn how real cyber attacks and defenses work in organizations\n" +
-      "• Develop practical understanding of ethical hacking and defensive security\n" +
-      "• Explore cybersecurity career paths and industry expectations\n" +
-      "• Interact with industry professionals and participate in practical challenges",
+      "NativesPlug 15 Day Learning Challenge: post authentic daily learning insights and tag NativesPlug and LOCUS on Facebook, Instagram, LinkedIn and TikTok.",
     info:
-      "1. Organizer: LOCUS 2026, Nepal's largest student-led national tech festival\n" +
-      "2. Duration: 4 days, Poush 24, 25, 27, 28\n" +
-      "3. Venue: Embark College near IOE Pulchowk Campus\n" +
-      "4. Eligibility: Open to students from engineering, CSIT, and applied science backgrounds\n" +
-      "5. Schedule: Sessions will be held in three shifts: Morning (8:00 AM to 10:00 AM) and Evening (3:00 PM to 5:00 PM)",
-    registration_link: "https://forms.gle/cgAc7JVGWUufV7XFA",
-    sponsoredby: [
-      {
-        name: "LOGPOINT",
-        image: logpoint,
+      "Event Dates: January 8 - January 22, 2027\n" +
+      "Registration Deadline: January 6, 2027\n" +
+      "Registration: nativesplug.com/events",
+    registration_link: "https://nativesplug.com/events",
+    sponsoredby: [{
+      name: "NATIVESPLUG",
+      image: nativesplug
+    }],
+  },
+
+    {
+    id: 8,
+    title: "LOCUS ALUMNI CONNECT",
+    date_and_time: {
+       start_date: "TBA",
+       end_date: "TBA",
+        time: "TBA"
+       },
+    imgSrc: "/assets/events/alumniconnect.png",
+    registration: { fee: "TBA",
+       button_text: "Join Now"
+       },
+    event_type: {
+       status: "Opened",
+       mode: "Online", 
+       category: "Event" 
       },
-    ],
+    prize: { prizePool: "",
+       popularChoicePrize: ""
+       },
+    contacts: [],
+    description:
+      "For Past Executive Committee members. Be a part of the LOCUS Alumni Network: reconnect with peers, build a stronger network and explore new opportunities.",
+    registration_link: "https://bit.ly/LOCUS_Alumni_Connect",
+    sponsoredby: [],
+  },
+
+    {
+    id: 9,
+    title: "CALL FOR PROJECTS",
+    date_and_time: {
+      start_date: "21st Magh, 2083",
+      end_date: "23rd Magh, 2083",
+      time: "TBA",
+    },
+    imgSrc: "/assets/events/callforprojects.png",
+    registration: {
+      fee: "TBA",
+      button_text: "Apply Now",
+      deadline: "15th January, 2027",
+    },
+    event_type: { 
+      status: "Opened",
+       mode: "Offline",
+        category: "Competition"
+       },
+    prize: { prizePool: "",
+       popularChoicePrize: ""
+       },
+    contacts: [{ name: "Anil B.K.",
+       phone: "9867525552" 
+      }],
+    description:
+      "Idea registration is open for the LOCUS 2027 exhibition on Magh 21, 22 and 23 at Pulchowk Campus.",
+    registration_link: "https://bit.ly/LOCUS_2027_Project_Registration",
+    sponsoredby: [],
   },
 
   {
-    id: 6,
-    title: "GIRLS LOCUS CUP",
+    id: 10,
+    title: "ROBO EVENTS",
     date_and_time: {
-      start_date: "13th Poush, 2082",
-      end_date: "15th Poush, 2082",
-      time: "Morning Shift: 7:30 AM - 9:30 AM, Evening Shift: 4:00 PM - 6:00 PM and 5:00 PM - 7:00 PM",
+      start_date: "21st Magh, 2083",
+      end_date: "23rd Magh, 2083",
+      time: "TBA",
     },
-    imgSrc: "/assets/events/girlslocuscup.png",
-    registration: {
-      fee: 0,
-      button_text: "Register Free",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "Event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 10,000",
-      popularChoicePrize: "",
-    },
+    imgSrc: "/assets/events/roboevents.png",
+    registration: { fee: "TBA",
+       button_text: "Register Now"
+       },
+    event_type: { 
+      status: "Opened",
+       mode: "Offline",
+        category: "Competition"
+       },
+    prize: { prizePool: "",
+       popularChoicePrize: ""
+       },
     contacts: [
-      {
-        name: "Kashish Bataju",
-        phone: "9817172888",
-      },
-      {
-        name: "Roshni Poudel",
-        phone: "9841181571",
-      },
+      { name: "Biplav Neupane", phone: "9849859365" },
+      { name: "Dipin Adhikari", phone: "9744343887" },
     ],
     description:
-      "The Girls Futsal Tournament is an engaging sports event promoting teamwork, competition, and physical fitness. Held at Pulchowk Campus, this four-day event features exciting matches designed for female players to showcase their skills and passion for football.\n\n" +
-      "Event Highlights:\n" +
-      "• Morning and evening shifts to accommodate participants\n" +
-      "• A fun and inclusive environment for players\n" +
-      "• A chance to connect and compete with other teams\n\n" +
-      "The tournament is free for all participants, fostering a spirit of community and active engagement in sports. Players can look forward to a memorable experience on the field, cheered on by enthusiastic supporters.",
-    rules:
-      "1. Teams must arrive 15 minutes before their scheduled matches.\n" +
-      "2. Players are responsible for their equipment.\n" +
-      "3. Teams should adhere to fair play and sportsmanship.\n" +
-      "4. The organizing committee reserves the right to make final decisions on disputes.\n" +
-      "5. Matches will be conducted according to standard futsal rules.",
-    registration_link: "https://bit.ly/GirlsFutsal2025",
-    sponsoredby: [
-      {
-        name: "Mirai Global",
-        image: miraiglobal,
-      },
-    ],
+      "Registration is open for the LOCUS 2027 robo events:\n" +
+      "• Robo Warz\n" +
+      "• Robo Soccer\n" +
+      "• Robo Rumble\n" +
+      "• Robo Pop\n" +
+      "• Dronacharya",
+    registration_link: "https://bit.ly/Locus_Robo_Events_2027",
+    sponsoredby: [],
   },
+
+
+  // {
+  //   id: 3,
+  //   title: "CYBER SHIELD",
+  //   date_and_time: {
+  //     start_date: "Poush 24, 2082",
+  //     end_date: "Poush 28, 2082",
+  //     time: "8:00 AM - 10:00 AM | 3:00 PM - 5:00 PM"
+  //   },
+  //   imgSrc: "/assets/events/cybershield.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Now/-",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Online",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Venue : Embark College",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Aashish Karki",
+  //       phone: "9862021531",
+  //     },
+  //     {
+  //       name: "Andis Paudel",
+  //       phone: "9862709753",
+  //     },
+  //   ],
+  //   description:
+  //     "CyberShield, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival." +
+  //     "It is a newly introduced, 4-day intensive workshop designed as a platform for students to gain practical exposure to cybersecurity, ethical hacking, and defensive security practices." +
+  //     "The event aims to introduce university students to the real-world cybersecurity landscape through concept-driven and hands-on learning. Participants will understand how cyber attacks occur, how organizations defend against them, and how security teams operate in practice by covering topics like:" +
+  //     "• Cybersecurity fundamentals, CIA Triad, threat vs vulnerability vs risk, and security domains\n" +
+  //     "• Types of cyber attacks, malware, phishing, social engineering, and the MITRE ATT&CK framework\n" +
+  //     "• Network scanning, reconnaissance, attack surface identification, and common network vulnerabilities\n" +
+  //     "• OWASP Top 10 web vulnerabilities, basic web exploitation, and secure coding principles.\n\n",
+  //   whyJoin:
+  //     "• Gain hands-on experience with real-world cybersecurity tools and labs\n" +
+  //     "• Learn how real cyber attacks and defenses work in organizations\n" +
+  //     "• Develop practical understanding of ethical hacking and defensive security\n" +
+  //     "• Explore cybersecurity career paths and industry expectations\n" +
+  //     "• Interact with industry professionals and participate in practical challenges",
+  //   info:
+  //     "1. Organizer: LOCUS 2026, Nepal's largest student-led national tech festival\n" +
+  //     "2. Duration: 4 days, Poush 24, 25, 27, 28\n" +
+  //     "3. Venue: Embark College near IOE Pulchowk Campus\n" +
+  //     "4. Eligibility: Open to students from engineering, CSIT, and applied science backgrounds\n" +
+  //     "5. Schedule: Sessions will be held in three shifts: Morning (8:00 AM to 10:00 AM) and Evening (3:00 PM to 5:00 PM)",
+  //   registration_link: "https://forms.gle/cgAc7JVGWUufV7XFA",
+  //   sponsoredby: [
+  //     {
+  //       name: "LOGPOINT",
+  //       image: logpoint,
+  //     },
+  //   ],
+  // },
+
+  //{
+  //   id: 6,
+  //   title: "GIRLS LOCUS CUP",
+  //   date_and_time: {
+  //     start_date: "13th Poush, 2082",
+  //     end_date: "15th Poush, 2082",
+  //     time: "Morning Shift: 7:30 AM - 9:30 AM, Evening Shift: 4:00 PM - 6:00 PM and 5:00 PM - 7:00 PM",
+  //   },
+  //   imgSrc: "/assets/events/girlslocuscup.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Free",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 10,000",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Kashish Bataju",
+  //       phone: "9817172888",
+  //     },
+  //     {
+  //       name: "Roshni Poudel",
+  //       phone: "9841181571",
+  //     },
+  //   ],
+  //   description:
+  //     "The Girls Futsal Tournament is an engaging sports event promoting teamwork, competition, and physical fitness. Held at Pulchowk Campus, this four-day event features exciting matches designed for female players to showcase their skills and passion for football.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Morning and evening shifts to accommodate participants\n" +
+  //     "• A fun and inclusive environment for players\n" +
+  //     "• A chance to connect and compete with other teams\n\n" +
+  //     "The tournament is free for all participants, fostering a spirit of community and active engagement in sports. Players can look forward to a memorable experience on the field, cheered on by enthusiastic supporters.",
+  //   rules:
+  //     "1. Teams must arrive 15 minutes before their scheduled matches.\n" +
+  //     "2. Players are responsible for their equipment.\n" +
+  //     "3. Teams should adhere to fair play and sportsmanship.\n" +
+  //     "4. The organizing committee reserves the right to make final decisions on disputes.\n" +
+  //     "5. Matches will be conducted according to standard futsal rules.",
+  //   registration_link: "https://bit.ly/GirlsFutsal2025",
+  //   sponsoredby: [
+  //     {
+  //       name: "Mirai Global",
+  //       image: miraiglobal,
+  //     },
+  //   ],
+  // },
 
   {
     id: 7,
     title: "HACK-A-WEEK",
     date_and_time: {
-      start_date: "Poush 17th, 2082",
-      end_date: "Poush 23nd, 2082",
+      start_date: "21 December, 2026",
+      end_date: "27 December, 2026",
       time: "TBA",
     },
-    imgSrc: "/assets/events/hackaweek.png",
+    imgSrc: "/assets/events/hack_a_week.jpg",
     registration: {
       fee: "300 per person",
       button_text: "Closed",
@@ -198,12 +419,12 @@ export const eventsData = [
     },
     contacts: [
       {
-        name: "Sadhana Panthi",
-        phone: "9749847424",
+        name: "Aeva Acharya",
+        phone: "9840113264",
       },
       {
-        name: "Bishal Lamichhane",
-        phone: "9864511097",
+        name: "Anil BK",
+        phone: "9867525552",
       },
     ],
     description:
@@ -227,121 +448,121 @@ export const eventsData = [
     ],
   },
 
-  {
-    id: 1,
-    title: "CODE-JAM",
-    date_and_time: {
-      start_date: "TBA",
-      // end_date: "Poush 26, 2082",
-      time: "TBA"
-    },
-    imgSrc: "/assets/events/codejam.png",
-    registration: {
-      fee: 0,
-      button_text: "Register Free/-",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Online",
-      category: "Event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 50,000",
-      popularChoicePrize: "Rs 4,500",
-    },
-    contacts: [
-      {
-        name: "Nissan Subedi",
-        phone: "9824015856",
-      },
-      {
-        name: "Sudip Kazi Basnet",
-        phone: "9841587481",
-      },
-    ],
-    description:
-      "CodeJam, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival, designed to bring together developers and programmers for a competitive and innovative challenge. " +
-      "It is a platform where students dive into the art of problem-solving, algorithm design, and efficient coding.\n\n" +
-      "The event involves a series of proceedings where technique and algorithm are used to evaluate the participant's expertise. Participants will tackle algorithmic challenges covering various domains such as:\n" +
-      "• Graph theory\n" +
-      "• Number theory\n" +
-      "• Dynamic programming\n" +
-      "• And more, with varying levels of difficulty\n\n" +
-      "Why join?\n" +
-      "• Sharpen your analytical skills and enhance programming proficiency\n" +
-      "• Experience the thrill of competitive coding\n" +
-      "• Encourage algorithmic thinking and problem solving\n" +
-      "• Get a chance to bring your skill to grow and prosper personally\n" +
-      "• Compete for exciting prizes",
-    rules:
-      "1. Competition Levels: The event has two levels for fair competition: Beginners (mainly for 1st and 2nd year students) and Advanced (for 3rd and 4th year students, and graduates are welcome)\n" +
-      "2. Beginners' Task: Solve the problem in the allocated time; time and space complexity will not be taken into account\n" +
-      "3. Advanced Task: Solve the problem in the allocated time constraint; Time and space complexity will be taken into account\n" +
-      "4. Format: The competition will be conducted online using platforms such as VJudge\n" +
-      "5. Scoring: Participants are ranked based on the number of correct solutions and the time taken to submit them\n" +
-      "6. Evaluation: VJudge will automatically evaluate submissions and check for correctness and plagiarism\n" +
-      "7. Penalties: Negative marking will be applied for wrong submissions",
-    sponsoredby: [
-      {
-        name: "LOGPOINT",
-        image: logpoint,
-      },
-    ],
-  },
+  // {
+  //   id: 1,
+  //   title: "CODE-JAM",
+  //   date_and_time: {
+  //     start_date: "TBA",
+  //     // end_date: "Poush 26, 2082",
+  //     time: "TBA"
+  //   },
+  //   imgSrc: "/assets/events/codejam.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Free/-",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Online",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 50,000",
+  //     popularChoicePrize: "Rs 4,500",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Nissan Subedi",
+  //       phone: "9824015856",
+  //     },
+  //     {
+  //       name: "Sudip Kazi Basnet",
+  //       phone: "9841587481",
+  //     },
+  //   ],
+  //   description:
+  //     "CodeJam, presented by LOGPOINT, is a pre-event of LOCUS-2026, the 22nd National Technological Festival, designed to bring together developers and programmers for a competitive and innovative challenge. " +
+  //     "It is a platform where students dive into the art of problem-solving, algorithm design, and efficient coding.\n\n" +
+  //     "The event involves a series of proceedings where technique and algorithm are used to evaluate the participant's expertise. Participants will tackle algorithmic challenges covering various domains such as:\n" +
+  //     "• Graph theory\n" +
+  //     "• Number theory\n" +
+  //     "• Dynamic programming\n" +
+  //     "• And more, with varying levels of difficulty\n\n" +
+  //     "Why join?\n" +
+  //     "• Sharpen your analytical skills and enhance programming proficiency\n" +
+  //     "• Experience the thrill of competitive coding\n" +
+  //     "• Encourage algorithmic thinking and problem solving\n" +
+  //     "• Get a chance to bring your skill to grow and prosper personally\n" +
+  //     "• Compete for exciting prizes",
+  //   rules:
+  //     "1. Competition Levels: The event has two levels for fair competition: Beginners (mainly for 1st and 2nd year students) and Advanced (for 3rd and 4th year students, and graduates are welcome)\n" +
+  //     "2. Beginners' Task: Solve the problem in the allocated time; time and space complexity will not be taken into account\n" +
+  //     "3. Advanced Task: Solve the problem in the allocated time constraint; Time and space complexity will be taken into account\n" +
+  //     "4. Format: The competition will be conducted online using platforms such as VJudge\n" +
+  //     "5. Scoring: Participants are ranked based on the number of correct solutions and the time taken to submit them\n" +
+  //     "6. Evaluation: VJudge will automatically evaluate submissions and check for correctness and plagiarism\n" +
+  //     "7. Penalties: Negative marking will be applied for wrong submissions",
+  //   sponsoredby: [
+  //     {
+  //       name: "LOGPOINT",
+  //       image: logpoint,
+  //     },
+  //   ],
+  // },
 
-  {
-    id: 2,
-    title: "GIRLS-TO-CODE",
-    date_and_time: {
-      start_date: "Poush 26th, 2082",
-      end_date: "Poush 27th, 2082",
-      time: "10:00 AM - 4:00 PM",
-    },
-    imgSrc: "/assets/events/girlstocode.png",
-    registration: {
-      fee: 0,
-      button_text: "Apply Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "Training Program",
-    },
-    prize: {
-      prizePool: "",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Anisha Paudel",
-        phone: "9860123456",
-      },
-      {
-        name: "Ritika Lama",
-        phone: "9812348912",
-      },
-    ],
-    description:
-      "GIRLS-TO-CODE is an empowering initiative designed to introduce girls to the world of programming. This beginner-friendly program helps participants build confidence and develop foundational tech skills. The curriculum includes:\n\n" +
-      "• Programming basics (Python/JavaScript)\n" +
-      "• Web development fundamentals\n" +
-      "• Problem-solving through coding exercises\n" +
-      "• Introduction to UI/UX design\n" +
-      "• Mentorship sessions with women in tech\n\n" +
-      "What participants gain:\n" +
-      "• A supportive learning environment\n" +
-      "• Hands-on mini-projects\n" +
-      "• Guidance from experienced mentors\n" +
-      "• Peer networking opportunities\n" +
-      "• Certification upon completion",
-    rules:
-      "1. Only female participants are eligible\n" +
-      "2. Basic computer knowledge recommended but not required\n" +
-      "3. Participants must attend at least 80% of sessions\n" +
-      "4. Bring your own laptop\n" +
-      "5. Maintain respectful and inclusive behavior",
-    sponsoredby: [],
-  },
+  // {
+  //   id: 2,
+  //   title: "GIRLS-TO-CODE",
+  //   date_and_time: {
+  //     start_date: "Poush 26th, 2082",
+  //     end_date: "Poush 27th, 2082",
+  //     time: "10:00 AM - 4:00 PM",
+  //   },
+  //   imgSrc: "/assets/events/girlstocode.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Apply Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "Training Program",
+  //   },
+  //   prize: {
+  //     prizePool: "",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Anisha Paudel",
+  //       phone: "9860123456",
+  //     },
+  //     {
+  //       name: "Ritika Lama",
+  //       phone: "9812348912",
+  //     },
+  //   ],
+  //   description:
+  //     "GIRLS-TO-CODE is an empowering initiative designed to introduce girls to the world of programming. This beginner-friendly program helps participants build confidence and develop foundational tech skills. The curriculum includes:\n\n" +
+  //     "• Programming basics (Python/JavaScript)\n" +
+  //     "• Web development fundamentals\n" +
+  //     "• Problem-solving through coding exercises\n" +
+  //     "• Introduction to UI/UX design\n" +
+  //     "• Mentorship sessions with women in tech\n\n" +
+  //     "What participants gain:\n" +
+  //     "• A supportive learning environment\n" +
+  //     "• Hands-on mini-projects\n" +
+  //     "• Guidance from experienced mentors\n" +
+  //     "• Peer networking opportunities\n" +
+  //     "• Certification upon completion",
+  //   rules:
+  //     "1. Only female participants are eligible\n" +
+  //     "2. Basic computer knowledge recommended but not required\n" +
+  //     "3. Participants must attend at least 80% of sessions\n" +
+  //     "4. Bring your own laptop\n" +
+  //     "5. Maintain respectful and inclusive behavior",
+  //   sponsoredby: [],
+  // },
 
   // {
   //   id: 2,
@@ -405,73 +626,73 @@ export const eventsData = [
   //   ],
   // },
 
-  {
-    id: 3,
-    title: "15 DAYS OF LEARNING",
-    date_and_time: {
-      start_date: "Poush 29, 2082",
-      end_date: "Magh 17, 2082",
-      time: "All"
-    },
-    imgSrc: "/assets/events/15-days-of-learning.png",
-    registration: {
-      fee: 0,
-      button_text: "Register Now/-",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Online",
-      category: "Event",
-    },
-    prize: {
-      prizePool: "Prizes: Stickers, T-shirts, and Vouchers",
-    },
-    contacts: [
-      {
-        name: "Ashim Sapkota",
-        phone: "9846567535",
-      },
-      {
-        name: "Tilak Thapa",
-        phone: "9849860159",
-      },
-    ],
-    description:
-      "NativesPlug 15 Day Learning Challenge is a structured online learning initiative designed to encourage consistent skill development through daily course completion." +
-      "The challenge motivates learners to build discipline, enhance knowledge, and showcase their learning journey through social media engagement." +
-      "• 15-day, 10-day, and 5-day continuous learning milestones\n" +
-      "• Daily course completion with individual certificates\n" +
-      "• Social media posting to reflect learning insights and experiences\n" +
-      "• Onsite prize distribution during LOCUS grand prize ceremony\n\n",
-    whyJoin:
-      "• Build a habit of continuous learning over 15 days\n" +
-      "• Earn NativesPlug vouchers and exclusive rewards\n" +
-      "• Receive digital certificates and course completion certificates\n" +
-      "• Get LinkedIn account endorsement for top performers\n" +
-      "• Win merchandise like T-shirts and stickers\n" +
-      "• Increase visibility by sharing learning insights on social media",
-    info:
-      "1. Event Name: NativesPlug 15 Day Learning Challenge\n" +
-      "2. Start Date: Jan 13 (Poush 29)\n" +
-      "3. End Date: Jan 31 (Magh 17)\n" +
-      "4. Registration Link: https://nativesplug.com/events\n" +
-      "5. Prizes:\n" +
-      "   - 15 Days Continuous Completion: Rs. 500 voucher, LinkedIn endorsement, digital certificate, course certificates, T-shirt, stickers\n" +
-      "   - 10 Days Continuous Completion: Rs. 150 voucher, course certificates, stickers\n" +
-      "   - 5 Days Continuous Completion: Course certificates, stickers\n" +
-      "6. Posting Rules:\n" +
-      "   - Must tag NativesPlug on Facebook or LinkedIn\n" +
-      "   - Avoid repetitive challenge-related phrases\n" +
-      "   - Use reflective and insight-based post formats\n" +
-      "7. Note: T-shirts and stickers must be collected onsite during LOCUS grand prize distribution",
-    registration_link: "https://nativesplug.com/events",
-    sponsoredby: [
-      {
-        name: "NATIVESPLUG",
-        image: nativesplug,
-      },
-    ],
-  },
+  // {
+  //   id: 3,
+  //   title: "15 DAYS OF LEARNING",
+  //   date_and_time: {
+  //     start_date: "Poush 29, 2082",
+  //     end_date: "Magh 17, 2082",
+  //     time: "All"
+  //   },
+  //   imgSrc: "/assets/events/15-days-of-learning.png",
+  //   registration: {
+  //     fee: 0,
+  //     button_text: "Register Now/-",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Online",
+  //     category: "Event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizes: Stickers, T-shirts, and Vouchers",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Ashim Sapkota",
+  //       phone: "9846567535",
+  //     },
+  //     {
+  //       name: "Tilak Thapa",
+  //       phone: "9849860159",
+  //     },
+  //   ],
+  //   description:
+  //     "NativesPlug 15 Day Learning Challenge is a structured online learning initiative designed to encourage consistent skill development through daily course completion." +
+  //     "The challenge motivates learners to build discipline, enhance knowledge, and showcase their learning journey through social media engagement." +
+  //     "• 15-day, 10-day, and 5-day continuous learning milestones\n" +
+  //     "• Daily course completion with individual certificates\n" +
+  //     "• Social media posting to reflect learning insights and experiences\n" +
+  //     "• Onsite prize distribution during LOCUS grand prize ceremony\n\n",
+  //   whyJoin:
+  //     "• Build a habit of continuous learning over 15 days\n" +
+  //     "• Earn NativesPlug vouchers and exclusive rewards\n" +
+  //     "• Receive digital certificates and course completion certificates\n" +
+  //     "• Get LinkedIn account endorsement for top performers\n" +
+  //     "• Win merchandise like T-shirts and stickers\n" +
+  //     "• Increase visibility by sharing learning insights on social media",
+  //   info:
+  //     "1. Event Name: NativesPlug 15 Day Learning Challenge\n" +
+  //     "2. Start Date: Jan 13 (Poush 29)\n" +
+  //     "3. End Date: Jan 31 (Magh 17)\n" +
+  //     "4. Registration Link: https://nativesplug.com/events\n" +
+  //     "5. Prizes:\n" +
+  //     "   - 15 Days Continuous Completion: Rs. 500 voucher, LinkedIn endorsement, digital certificate, course certificates, T-shirt, stickers\n" +
+  //     "   - 10 Days Continuous Completion: Rs. 150 voucher, course certificates, stickers\n" +
+  //     "   - 5 Days Continuous Completion: Course certificates, stickers\n" +
+  //     "6. Posting Rules:\n" +
+  //     "   - Must tag NativesPlug on Facebook or LinkedIn\n" +
+  //     "   - Avoid repetitive challenge-related phrases\n" +
+  //     "   - Use reflective and insight-based post formats\n" +
+  //     "7. Note: T-shirts and stickers must be collected onsite during LOCUS grand prize distribution",
+  //   registration_link: "https://nativesplug.com/events",
+  //   sponsoredby: [
+  //     {
+  //       name: "NATIVESPLUG",
+  //       image: nativesplug,
+  //     },
+  //   ],
+  // },
 
   // {
   //   id: 5,
@@ -569,86 +790,86 @@ export const eventsData = [
   //     "https://docs.google.com/forms/d/1Ec1v19OcbV5u9AW_ZVGcNshDWRRqc-RoX_Y1DQ0Irus/edit",
   // },
 
-  {
-    id: 8,
-    title: "Walkathon",
-    date_and_time: {
-      start_date: "2082-10-10",
-      end_date: "2082-10-15",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/walkathon.png",
-    registration: {
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Starting Soon",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Nishanta Subedi",
-        phone: "9824015856",
-      }
-    ],
-    description:
-      "The LOCUS Walkathon is a one-day awareness event organized prior to the LOCUS Exhibition to promote innovation, technology, and student creativity. This peaceful rally brings together students and tech enthusiasts to spread awareness about the upcoming LOCUS 2026 Exhibition and its vision for Nepal’s technological future.\n\n" +
-      "Event Highlights:\n" +
-      "• Peaceful awareness walk led by students and technology enthusiasts\n" +
-      "• Promotion of the LOCUS 2026 Exhibition and its core theme\n" +
-      "• Public engagement across key areas of the city\n\n" +
-      "The Walkathon will be held on Magh 10 as part of the pre-exhibition activities of LOCUS 2026. The time schedule and route of the walkathon will be finalized and announced soon. This event reflects LOCUS’s commitment to public outreach, innovation awareness, and responsible student-led initiatives.",
-    registration_link:
-      "https://forms.gle/dimud2cgpX3CDcik9",
-    sponsoredby: [
-    ],
-  },
+  // {
+  //   id: 8,
+  //   title: "Walkathon",
+  //   date_and_time: {
+  //     start_date: "2082-10-10",
+  //     end_date: "2082-10-15",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/walkathon.png",
+  //   registration: {
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Starting Soon",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Nishanta Subedi",
+  //       phone: "9824015856",
+  //     }
+  //   ],
+  //   description:
+  //     "The LOCUS Walkathon is a one-day awareness event organized prior to the LOCUS Exhibition to promote innovation, technology, and student creativity. This peaceful rally brings together students and tech enthusiasts to spread awareness about the upcoming LOCUS 2026 Exhibition and its vision for Nepal’s technological future.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Peaceful awareness walk led by students and technology enthusiasts\n" +
+  //     "• Promotion of the LOCUS 2026 Exhibition and its core theme\n" +
+  //     "• Public engagement across key areas of the city\n\n" +
+  //     "The Walkathon will be held on Magh 10 as part of the pre-exhibition activities of LOCUS 2026. The time schedule and route of the walkathon will be finalized and announced soon. This event reflects LOCUS’s commitment to public outreach, innovation awareness, and responsible student-led initiatives.",
+  //   registration_link:
+  //     "https://forms.gle/dimud2cgpX3CDcik9",
+  //   sponsoredby: [
+  //   ],
+  // },
 
-  {
-    id: 8,
-    title: "Flashmob",
-    date_and_time: {
-      start_date: "2082-10-01",
-      end_date: "2082-10-06",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/flashmob.png",
-    registration: {
-      fee: "Rs 1000",
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Training in Progress",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Sudip Kazi Basnet",
-        phone: "9841587481",
-      },
-    ],
-    description:
-      "The LOCUS Flashmob is a vibrant promotional event organized as part of the pre-exhibition outreach for LOCUS 2026. This energetic performance aims to engage the public, create excitement, and spread awareness about Nepal’s premier national-level technological festival.\n\n" +
-      "Event Highlights:\n" +
-      "• Energetic flashmob performances by student volunteers\n" +
-      "• Public engagement and promotion of the LOCUS 2026 Exhibition\n" +
-      "• Creative outreach at popular public venues\n\n" +
-      "The Flashmob is scheduled to be held on Magh 10 as a marketing and awareness activity for LOCUS 2026. The performance will involve approximately 50 students and will last for 15–20 minutes. The exact venue and time will be finalized and announced soon. This initiative reflects LOCUS’s commitment to creative promotion and meaningful public engagement.",
-    registration_link:
-      "https://forms.gle/ZesCQYtd76doskU96",
-    sponsoredby: [
-    ],
-  },
+//   {
+//     id: 8,
+//     title: "Flashmob",
+//     date_and_time: {
+//       start_date: "2082-10-01",
+//       end_date: "2082-10-06",
+//       time: "10 am onwards",
+//     },
+//     imgSrc: "/assets/events/flashmob.png",
+//     registration: {
+//       fee: "Rs 1000",
+//       button_text: "Register Now",
+//     },
+//     event_type: {
+//       status: "Closed",
+//       mode: "Offline",
+//       category: "event",
+//     },
+//     prize: {
+//       prizePool: "Training in Progress",
+//       popularChoicePrize: "",
+//     },
+//     contacts: [
+//       {
+//         name: "Sudip Kazi Basnet",
+//         phone: "9841587481",
+//       },
+//     ],
+//     description:
+//       "The LOCUS Flashmob is a vibrant promotional event organized as part of the pre-exhibition outreach for LOCUS 2026. This energetic performance aims to engage the public, create excitement, and spread awareness about Nepal’s premier national-level technological festival.\n\n" +
+//       "Event Highlights:\n" +
+//       "• Energetic flashmob performances by student volunteers\n" +
+//       "• Public engagement and promotion of the LOCUS 2026 Exhibition\n" +
+//       "• Creative outreach at popular public venues\n\n" +
+//       "The Flashmob is scheduled to be held on Magh 10 as a marketing and awareness activity for LOCUS 2026. The performance will involve approximately 50 students and will last for 15–20 minutes. The exact venue and time will be finalized and announced soon. This initiative reflects LOCUS’s commitment to creative promotion and meaningful public engagement.",
+//     registration_link:
+//       "https://forms.gle/ZesCQYtd76doskU96",
+//     sponsoredby: [
+//     ],
+//   },
 ];
 
 // Main Events Data - Events happening during main LOCUS festival

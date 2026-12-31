@@ -67,29 +67,18 @@
   ],
   "hackaWeekTeam": [
     {
-      "name": "Sandip Katel",
+      "name": "Aeva Acharya",
       "designation": "Organizer",
-      "imageUrl": "https://i.postimg.cc/3wgBC3NL/Sandip-Katel.jpg"
+      "imageUrl": "assets/committee27/aeva.jpg",
+      "instagram": "https://www.instagram.com/aforaevaaaaa/",
+      "linkedin": "https://www.linkedin.com/in/aevaacharya/"
     },
     {
-      "name": "Saphal Rimal",
+      "name": "Anil B.K.",
       "designation": "Organizer",
-      "imageUrl": "https://i.postimg.cc/KYnNrmjs/Saphal-Rimal.png"
-    },
-    {
-      "name": "Pragalbha Acharya",
-      "designation": "Organizer",
-      "imageUrl": "https://i.postimg.cc/tgh5t9Jx/Pragalbha-Acharya.jpg"
-    },
-    {
-      "name": "Ashok Parsad Neupane",
-      "designation": "Organizer",
-      "imageUrl": "https://i.postimg.cc/3wgBC3N4/ashok.jpg"
-    },
-    {
-      "name": "Jeevan Neupane",
-      "designation": "Organizer",
-      "imageUrl": "https://res.cloudinary.com/chatappjeevanneupane/image/upload/v1730944042/vp9z8mt1oushfsszpdvg.jpg"
+      "imageUrl": "assets/committee27/anil.jpg",
+      "instagram": "https://www.instagram.com/anilbk100/",
+      "linkedin": "https://www.linkedin.com/in/anilbk1/"
     }
   ]
 }

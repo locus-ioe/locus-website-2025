@@ -6,9 +6,8 @@ const normalizeStatus = (status) => (status || "").trim().toLowerCase();
 const getStatusPriority = (status) => {
   const normalized = normalizeStatus(status);
   if (normalized === "opened" || normalized === "open") return 0;
-  if (normalized === "active" || normalized === "ongoing") return 1;
-  if (normalized === "upcoming" || normalized === "coming soon") return 2;
-  if (normalized === "closed") return 4;
+  if (normalized === "upcoming" || normalized === "coming soon") return 1;
+  if (normalized === "closed") return 2;
   return 3;
 };
 
@@ -66,7 +65,7 @@ const getStatusBadgeClasses = (status) => {
  * Shared grid component that sorts events (Opened/Open first, Closed last)
  * and renders event cards with status badges.
  */
-const EventCardsGrid = ({ events = [], numEventsToShow = events.length }) => {
+const EventCardsGrid = ({ events = [], numEventsToShow = events.length, eventOrder = [] }) => {
   const eventsToDisplay = useMemo(() => {
     const sorted = [...events].sort((a, b) => {
       const priorityA = getStatusPriority(a.event_type?.status);
@@ -76,13 +75,21 @@ const EventCardsGrid = ({ events = [], numEventsToShow = events.length }) => {
         return priorityA - priorityB;
       }
 
-      // Keep Walkathon at the end among closed events
-      if (priorityA === 4) {
-        const isWalkathonA = (a.title || "").trim().toLowerCase() === "walkathon";
-        const isWalkathonB = (b.title || "").trim().toLowerCase() === "walkathon";
-        if (isWalkathonA !== isWalkathonB) {
-          return isWalkathonA ? 1 : -1;
+      // Keep Call for Projects first if it is ever closed.
+      if (priorityA === 2) {
+        const isImportantProjectA = (a.title || "").trim().toLowerCase() === "call for projects";
+        const isImportantProjectB = (b.title || "").trim().toLowerCase() === "call for projects";
+        if (isImportantProjectA !== isImportantProjectB) {
+          return isImportantProjectA ? -1 : 1;
         }
+      }
+
+      const eventOrderA = eventOrder.indexOf((a.title || "").trim().toUpperCase());
+      const eventOrderB = eventOrder.indexOf((b.title || "").trim().toUpperCase());
+      if (eventOrderA !== -1 || eventOrderB !== -1) {
+        if (eventOrderA === -1) return 1;
+        if (eventOrderB === -1) return -1;
+        if (eventOrderA !== eventOrderB) return eventOrderA - eventOrderB;
       }
 
       const timeA = parseEventDate(a.date_and_time?.start_date);
@@ -95,7 +102,7 @@ const EventCardsGrid = ({ events = [], numEventsToShow = events.length }) => {
     });
 
     return sorted.slice(0, numEventsToShow);
-  }, [events, numEventsToShow]);
+  }, [events, numEventsToShow, eventOrder]);
 
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-12">
@@ -135,7 +142,7 @@ const EventCardsGrid = ({ events = [], numEventsToShow = events.length }) => {
                   {status}
                 </span>
               )}
-              {!isClosed && (
+              {!isClosed && normalizeStatus(status) !== "coming soon" && (
                 <span className="ml-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-medium text-[#d946ef] hover:text-white bg-[#d946ef]/20 hover:bg-[#d946ef]/35 border border-[#d946ef]/40 hover:border-[#d946ef]/70 backdrop-blur-md shadow-sm transition-all duration-300 cursor-pointer">
                   <span>More</span>
                   <span className="transition-transform duration-300 group-hover:translate-x-0.5 font-bold">

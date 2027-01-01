@@ -154,7 +154,7 @@ export const eventsData = [
       end_date: "January 22, 2027",
       time: "All",
     },
-    imgSrc: "/assets/events/nativesPlugFinal.png",
+    imgSrc: "/assets/events/nativesPlugFinal_5x6.png",
     registration: {
       fee: 0,
       button_text: "Register Now",
@@ -214,6 +214,7 @@ export const eventsData = [
     sponsoredby: [],
   },
 
+  /*
     {
     id: 9,
     title: "CALL FOR PROJECTS",
@@ -225,7 +226,7 @@ export const eventsData = [
     imgSrc: "/assets/events/callforprojects.png",
     registration: {
       fee: "TBA",
-      button_text: "Apply Now",
+      button_text: "Register Now",
       deadline: "15th January, 2027",
     },
     event_type: { 
@@ -279,6 +280,7 @@ export const eventsData = [
     registration_link: "https://bit.ly/Locus_Robo_Events_2027",
     sponsoredby: [],
   },
+  */
 
 
   // {
@@ -564,67 +566,102 @@ export const eventsData = [
   //   sponsoredby: [],
   // },
 
-  // {
-  //   id: 2,
-  //   title: "SOFTWARE-FELLOWSHIP",
-  //   date_and_time: {
-  //     start_date: "July 16th, 2024",
-  //     end_date: "July 27th, 2024",
-  //     time: "9:00 AM - 5:00 PM",
-  //   },
-  //   imgSrc: SoftwareFellowship,
-  //   registration: {
-  //     fee: 200,
-  //     button_text: "Register 200/-",
-  //   },
-  //   event_type: {
-  //     status: "Closed",
-  //     mode: "Offline",
-  //     category: "Workshop",
-  //   },
-  //   prize: {
-  //     prizePool: "",
-  //     popularChoicePrize: "",
-  //   },
-  //   contacts: [
-  //     {
-  //       name: "Pratik Shrestha",
-  //       phone: "9840667466",
-  //     },
-  //     {
-  //       name: "Divya Karki",
-  //       phone: "9863867235",
-  //     },
-  //   ],
-  //   description:
-  //     "The Locus Committee's Software Fellowship is a comprehensive workshop series providing deep insights into modern technologies. This intensive program covers:\n\n" +
-  //     "• Web Development: HTML, CSS, JavaScript, React\n" +
-  //     "• UI/UX Design: Figma\n" +
-  //     "• Backend Development: Databases, APIs\n" +
-  //     "• Data Science & AI: Python, Machine Learning\n\n" +
-  //     "Participants benefit from:\n" +
-  //     "• Hands-on project experience\n" +
-  //     "• Industry expert mentorship\n" +
-  //     "• Networking opportunities\n" +
-  //     "• Access to latest tools and technologies\n" +
-  //     "• Professional development resources",
-  //   rules:
-  //     "1. Regular attendance is mandatory\n" +
-  //     "2. Participants must bring their own laptops\n" +
-  //     "3. Prior basic programming knowledge recommended\n" +
-  //     "4. Active participation in projects required\n" +
-  //     "5. Code of conduct must be followed",
-  //   sponsoredby: [
-  //     {
-  //       name: "TechAxis",
-  //       image: techaxis,
-  //     },
-  //     {
-  //       name: "JobAxle",
-  //       image: jobaxle,
-  //     },
-  //   ],
-  // },
+  {
+    id: 2,
+    title: "SOFTWARE-FELLOWSHIP",
+    date_and_time: {
+      start_date: "July 15th, 2026",
+      end_date: "July 23rd, 2026",
+      time: "7:00 AM - 9:00 AM & 5:00 PM - 7:00 PM",
+    },
+    imgSrc: "/assets/events/S.F_Final.png",
+    registration: {
+      fee: 250,
+      button_text: "Register 250/-",
+    },
+    event_type: {
+      status: "Closed",
+      mode: "Offline",
+      category: "Workshop",
+    },
+    prize: {
+      prizePool: "",
+      popularChoicePrize: "",
+    },
+    contacts: [
+      {
+        name: "Aeva Acharya",
+        phone: "9840113264",
+      },
+      {
+        name: "Anil BK",
+        phone: "9867525552",
+      },
+    ],
+    description:
+      "The Locus Committee's Software Fellowship is a comprehensive workshop series providing deep insights into modern technologies. This intensive program covers:\n\n" +
+      "• Web Development: HTML, CSS, JavaScript, React\n" +
+      "• UI/UX Design: Figma\n" +
+      "• Backend Development: Databases, APIs\n" +
+      "• Data Science & AI: Python, Machine Learning\n\n" +
+      "Participants benefit from:\n" +
+      "• Hands-on project experience\n" +
+      "• Industry expert mentorship\n" +
+      "• Networking opportunities\n" +
+      "• Access to latest tools and technologies\n" +
+      "• Professional development resources",
+    rules:
+      "1. Regular attendance is mandatory\n" +
+      "2. Participants must bring their own laptops\n" +
+      "3. Prior basic programming knowledge recommended\n" +
+      "4. Active participation in projects required\n" +
+      "5. Code of conduct must be followed",
+    registration_link: "https://bit.ly/SoftwareFellowship2027",
+    sponsoredby: [],
+  },
+
+  {
+    id: 5,
+    title: "ELECTRICAL DESIGN WORKSHOP",
+    date_and_time: {
+      start_date: "25 Shrawan, 2083",
+      end_date: "30 Shrawan, 2083",
+      time: "7:00 AM - 9:00 AM",
+    },
+    imgSrc: "/assets/events/EDW registration.png",
+    registration: {
+      fee: 150,
+      button_text: "Register 150/-",
+    },
+    event_type: {
+      status: "Closed",
+      mode: "Offline",
+      category: "Workshop",
+    },
+    prize: {
+      prizePool: "",
+      popularChoicePrize: "",
+    },
+    contacts: [
+      {
+        name: "Biplav Neupane",
+        phone: "9849859365",
+      },
+      {
+        name: "Manish Karn",
+        phone: "9844322944",
+      },
+    ],
+    description:
+      "Electrical Design Workshop organized as part of LOCUS 2027. The workshop will be held at Pulchowk Campus from 25 to 30 Shrawan, 2083.",
+    info:
+      "Workshop Dates: 25-30 Shrawan, 2083\n" +
+      "Time: 7:00 AM - 9:00 AM\n" +
+      "Venue: Pulchowk Campus\n" +
+      "Registration Fee: NPR 150/- per person",
+    registration_link: "https://bit.ly/Electrical_Design_Workshop",
+    sponsoredby: [],
+  },
 
   // {
   //   id: 3,
@@ -878,31 +915,31 @@ export const mainEventsData = [
     id: 8,
     title: "LOCUS Exhibition",
     date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
+      start_date: "2083-10-21",
+      end_date: "2083-10-23",
       time: "10 am onwards",
     },
-    imgSrc: "/assets/events/exhibition.png",
+    imgSrc: "/assets/events/LOCUS 2027 – Tech Exhibition Date Post (1).png",
     registration: {
       button_text: "Register Now",
     },
     event_type: {
-      status: "Closed",
+      status: "Coming Soon",
       mode: "Offline",
       category: "event",
     },
     prize: {
-      prizePool: "Prizepool : Rs 80,000 + ",
+      prizePool: "",
       popularChoicePrize: "",
     },
     contacts: [
       {
-        name: "Bishal Lamichhane",
-        phone: "9864511097",
+        name: "Aeva Acharya",
+        phone: "9840113264",
       },
       {
-        name: "Sudip Adhikari",
-        phone: "9867986412",
+        name: "Anil BK",
+        phone: "9867525552",
       },
     ],
     description:
@@ -917,227 +954,305 @@ export const mainEventsData = [
   },
   {
     id: 9,
-    title: "Dronacharya 2026",
+    title: "CALL FOR PROJECTS",
     date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
-      time: "10 am onwards",
+      start_date: "21st Magh, 2083",
+      end_date: "23rd Magh, 2083",
+      time: "TBA",
     },
-    imgSrc: "/assets/events/dronacharya.png",
+    imgSrc: "/assets/events/callforprojects.png",
     registration: {
-      fee: "Rs 1000",
+      fee: "TBA",
       button_text: "Register Now",
+      deadline: "15th January, 2027",
     },
     event_type: {
-      status: "Closed",
-      mode: "offline",
-      category: "event",
+      status: "Opened",
+      mode: "Offline",
+      category: "Competition",
     },
     prize: {
-      prizePool: "Prize Pool: Rs 30,000+",
+      prizePool: "",
       popularChoicePrize: "",
     },
-    contacts: [
-      {
-        name: "Aashutosh Pandey",
-        phone: "9804875975",
-      },
-      {
-        name: "Divyanshu Mishra",
-        phone: "9847755937",
-      },
-    ],
+    contacts: [{ name: "Anil B.K.", phone: "9867525552" }],
     description:
-      "Dronacharya 2026 is a competitive drone racing and obstacle navigation contest conducted as part of LOCUS 2026. Teams of up to four members compete using a single drone that meets the specified technical requirements. The contest is designed to test precision flying, time management, and technical skill in a structured race-track environment.\n\n" +
-      "Contest Format:\n" +
-      "• Two rounds: Preliminary Round and Knock-out Round\n" +
-      "• Each round is 5 minutes long\n" +
-      "• Teams are ranked based on net time (completion time + penalties)\n\n" +
-      "The game field consists of multiple obstacle zones including tunnels, circular and rectangular frames, towers, and poles. Teams must navigate checkpoints in order while minimizing penalties. The winner is decided purely on time, with referee decisions used in case of ties.",
-    rules:
-      "1. Teams can have a maximum of 4 members and only one drone per team.\n" +
-      "2. The drone must fit within 600mm x 600mm dimensions and weigh no more than 2.5 kg.\n" +
-      "3. Maximum battery voltage allowed is 16V (4-cell LiPo).\n" +
-      "4. Preliminary round allows obstacle skipping with time penalties; knockout round does not allow skipping.\n" +
-      "5. Any act endangering people, equipment, or violating fair play may result in disqualification.\n" +
-      "6. Referee and organizer decisions are final for all unspecified situations.",
-    registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+      "Idea registration is open for the LOCUS 2027 exhibition on Magh 21, 22 and 23 at Pulchowk Campus.",
+    registration_link: "https://bit.ly/LOCUS_2027_Project_Registration",
+    sponsoredby: [],
   },
   {
     id: 10,
-    title: "RoboWarz 2026",
+    title: "ROBO EVENTS",
     date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
-      time: "10 am onwards",
+      start_date: "21st Magh, 2083",
+      end_date: "23rd Magh, 2083",
+      time: "TBA",
     },
-    imgSrc: "/assets/events/robowarz.png",
+    imgSrc: "/assets/events/roboevents.png",
     registration: {
-      fee: "Rs 3500",
+      fee: "TBA",
       button_text: "Register Now",
     },
     event_type: {
-      status: "Closed",
+      status: "Opened",
       mode: "Offline",
-      category: "event",
+      category: "Competition",
     },
     prize: {
-      prizePool: "Prizepool : Rs 60,000 + ",
+      prizePool: "",
       popularChoicePrize: "",
     },
     contacts: [
-      {
-        name: "Divyanshu Mishra",
-        phone: "9847755937",
-      },
+      { name: "Biplav Neupane", phone: "9849859365" },
+      { name: "Dipin Adhikari", phone: "9744343887" },
     ],
     description:
-      "RoboWarz 2026 is a competitive robot combat event organized under LOCUS 2026. Teams design and battle electrically powered robots in a purpose-built arena featuring pits, battlezones, and capture-the-flag mechanics. The competition emphasizes strategy, control, robustness, and safety.\n\n" +
-      "Event Highlights:\n" +
-      "• Intense robot battles in a 4.5m x 4.5m arena\n" +
-      "• Multiple scoring methods including pits, flips, and capture-the-flag\n" +
-      "• Group stage followed by knockout rounds\n\n" +
-      "Robots must meet strict weight, size, power, and weapon safety requirements. Matches are fast-paced and decided by points, tie-breakers, or opponent immobility, ensuring an exciting and skill-driven competition.",
-    rules:
-      "1. Teams must consist of 2 to 4 members with one designated team leader.\n" +
-      "2. Maximum robot weight is 15 kg including batteries; robots must fit within 50cm x 50cm x 50cm before the match.\n" +
-      "3. Robots must be electrically powered with battery voltage not exceeding 24V; IC engines are prohibited.\n" +
-      "4. Weapons may only push, flip, drag, or throw opponents; cutting, smashing, fire, water, and electromagnetic weapons are prohibited.\n" +
-      "5. Each match lasts 3 minutes, with points awarded for pits, flips, and capture-the-flag actions.\n" +
-      "6. Referee decisions are final, and violation of safety or gameplay rules may result in disqualification.",
-    registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+      "Registration is open for the LOCUS 2027 robo events:\n" +
+      "• Robo Warz\n" +
+      "• Robo Soccer\n" +
+      "• Robo Rumble\n" +
+      "• Robo Pop\n" +
+      "• Dronacharya",
+    registration_link: "https://bit.ly/Locus_Robo_Events_2027",
+    sponsoredby: [],
   },
-  {
-    id: 11,
-    title: "RoboSoccer 2026",
-    date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/robosoccer.png",
-    registration: {
-      fee: "Rs 2500",
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 40,000 + ",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Ghanshyam Bhandari",
-        phone: "9864413534 ",
-      },
-    ],
-    description:
-      "RoboSoccer 2026 is a multi-robot competitive event organized under LOCUS 2026, where teams compete using manually controlled robots in a soccer-style arena. The event evaluates robot control, maneuverability, kicking, flipping, and strategic teamwork in a fast-paced match environment.\n\n" +
-      "Event Highlights:\n" +
-      "• 3 vs 3 robot soccer matches\n" +
-      "• Structured gameplay with regular time, extra time, and penalty shootouts\n" +
-      "• Emphasis on control, strategy, and fair play\n\n" +
-      "The competition is played on a carpeted field designed like a soccer pitch, using a standard-sized ball. Teams must design compact, lightweight robots that comply with strict electrical and mechanical safety standards.",
-    rules:
-      "1. A team can have a maximum of 4 members, and each team must deploy at least 3 robots.\n" +
-      "2. Maximum robot dimensions are 30cm x 30cm x 30cm, with a maximum weight of 4kg.\n" +
-      "3. Robots must be manually controlled, electrically powered, and use on-board power supplies not exceeding 12V DC.\n" +
-      "4. No weapons, wired power supplies, or ready-made toy cars are allowed.\n" +
-      "5. A goal is valid only when the ball completely crosses the goal line; pushing the opponent goalkeeper for scoring is a foul.\n" +
-      "6. Decisions of referees and organizers are final, and rule violations may result in disqualification.",
-    registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
-  },
-  {
-    id: 12,
-    title: "RoboPop 2026",
-    date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/robopop.png",
-    registration: {
-      fee: "Rs 1000",
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 20,000 + ",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Ghanshyam Bhandari",
-        phone: "9864413534",
-      },
-    ],
-    description:
-      "RoboPop 2026 is an interactive robotics competition organized under LOCUS 2026, where teams compete using robots designed to pop balloons while protecting their own. The event follows a fast-paced, strategic best-of-three format and challenges teams on precision control, robot design, and tactical decision-making.\n\n" +
-      "Event Highlights:\n" +
-      "• Balloon-popping combat-style robotics game\n" +
-      "• Best-of-three knockout matches with wildcard rounds\n" +
-      "• Unique scoring system based on balloon color and strategy\n\n" +
-      "Each match lasts up to 5 minutes per round, with points awarded or deducted based on balloons popped. Teams must first clear opponent-colored balloons before targeting the opponent’s Queen Balloons, making RoboPop a blend of speed, control, and strategic gameplay.",
-    rules:
-      "1. Teams must consist of 2–3 members and designate a captain for communication with referees.\n" +
-      "2. Robots must fit within 350mm x 350mm x 350mm dimensions and weigh no more than 7 kg.\n" +
-      "3. Maximum operating voltage is 24V; only approved battery types are allowed.\n" +
-      "4. Accessories are limited to balloon-popping mechanisms only; blades, fire, lasers, and damaging weapons are prohibited.\n" +
-      "5. Popping balloons during setup time or violating gameplay order results in disqualification.\n" +
-      "6. Organizer and referee decisions are final; safety inspections are mandatory before competition.",
-    registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
-  },
-  {
-    id: 13,
-    title: "Robo Line Dash 2026",
-    date_and_time: {
-      start_date: "2082-10-16",
-      end_date: "2082-10-18",
-      time: "10 am onwards",
-    },
-    imgSrc: "/assets/events/robolinedash.png",
-    registration: {
-      fee: "Rs 1000",
-      button_text: "Register Now",
-    },
-    event_type: {
-      status: "Closed",
-      mode: "Offline",
-      category: "event",
-    },
-    prize: {
-      prizePool: "Prizepool : Rs 20,000 + ",
-      popularChoicePrize: "",
-    },
-    contacts: [
-      {
-        name: "Bishal Lamichhane",
-        phone: "9864511097",
-      },
-    ],
-    description:
-      "Robo Line Dash 2026 is an autonomous robotics competition under LOCUS 2026 where teams design a robot capable of following a black line through a maze and intelligently determining the shortest path. The challenge evaluates algorithm design, sensor integration, precision control, and optimization.\n\n" +
-      "Event Highlights:\n" +
-      "• Autonomous line-following and maze-solving challenge\n" +
-      "• Two-phase gameplay: Dry Run and Actual Run\n" +
-      "• Emphasis on shortest-path optimization and speed\n\n" +
-      "Robots first explore the maze during the Dry Run and store navigation data. In the Actual Run, they must traverse the maze using the optimal path in the shortest possible time while adhering strictly to safety and arena constraints.",
-    rules:
-      "1. Teams may consist of 1 to 4 members; only one member may handle the robot during gameplay.\n" +
-      "2. Robots must fit within 150mm x 150mm x 150mm dimensions and operate autonomously with on-board power not exceeding 16V.\n" +
-      "3. Robots must not damage, mark, or alter the maze; any such action results in immediate disqualification.\n" +
-      "4. The competition consists of a Dry Run (3 minutes) and an Actual Run (2 minutes 30 seconds); no restarts are allowed in the Actual Run.\n" +
-      "5. Laptops, wireless devices, and external communication are prohibited near the arena during runs.\n" +
-      "6. Judges’ and organizers’ decisions are final, and violations of rules may lead to penalties or disqualification.",
-    registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
-  }
+  // {
+  //   id: 9,
+  //   title: "Dronacharya 2026",
+  //   date_and_time: {
+  //     start_date: "2082-10-16",
+  //     end_date: "2082-10-18",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/dronacharya.png",
+  //   registration: {
+  //     fee: "Rs 1000",
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prize Pool: Rs 30,000+",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Aashutosh Pandey",
+  //       phone: "9804875975",
+  //     },
+  //     {
+  //       name: "Divyanshu Mishra",
+  //       phone: "9847755937",
+  //     },
+  //   ],
+  //   description:
+  //     "Dronacharya 2026 is a competitive drone racing and obstacle navigation contest conducted as part of LOCUS 2026. Teams of up to four members compete using a single drone that meets the specified technical requirements. The contest is designed to test precision flying, time management, and technical skill in a structured race-track environment.\n\n" +
+  //     "Contest Format:\n" +
+  //     "• Two rounds: Preliminary Round and Knock-out Round\n" +
+  //     "• Each round is 5 minutes long\n" +
+  //     "• Teams are ranked based on net time (completion time + penalties)\n\n" +
+  //     "The game field consists of multiple obstacle zones including tunnels, circular and rectangular frames, towers, and poles. Teams must navigate checkpoints in order while minimizing penalties. The winner is decided purely on time, with referee decisions used in case of ties.",
+  //   rules:
+  //     "1. Teams can have a maximum of 4 members and only one drone per team.\n" +
+  //     "2. The drone must fit within 600mm x 600mm dimensions and weigh no more than 2.5 kg.\n" +
+  //     "3. Maximum battery voltage allowed is 16V (4-cell LiPo).\n" +
+  //     "4. Preliminary round allows obstacle skipping with time penalties; knockout round does not allow skipping.\n" +
+  //     "5. Any act endangering people, equipment, or violating fair play may result in disqualification.\n" +
+  //     "6. Referee and organizer decisions are final for all unspecified situations.",
+  //   registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+  // },
+  // {
+  //   id: 10,
+  //   title: "RoboWarz 2026",
+  //   date_and_time: {
+  //     start_date: "2082-10-16",
+  //     end_date: "2082-10-18",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/robowarz.png",
+  //   registration: {
+  //     fee: "Rs 3500",
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 60,000 + ",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Divyanshu Mishra",
+  //       phone: "9847755937",
+  //     },
+  //   ],
+  //   description:
+  //     "RoboWarz 2026 is a competitive robot combat event organized under LOCUS 2026. Teams design and battle electrically powered robots in a purpose-built arena featuring pits, battlezones, and capture-the-flag mechanics. The competition emphasizes strategy, control, robustness, and safety.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Intense robot battles in a 4.5m x 4.5m arena\n" +
+  //     "• Multiple scoring methods including pits, flips, and capture-the-flag\n" +
+  //     "• Group stage followed by knockout rounds\n\n" +
+  //     "Robots must meet strict weight, size, power, and weapon safety requirements. Matches are fast-paced and decided by points, tie-breakers, or opponent immobility, ensuring an exciting and skill-driven competition.",
+  //   rules:
+  //     "1. Teams must consist of 2 to 4 members with one designated team leader.\n" +
+  //     "2. Maximum robot weight is 15 kg including batteries; robots must fit within 50cm x 50cm x 50cm before the match.\n" +
+  //     "3. Robots must be electrically powered with battery voltage not exceeding 24V; IC engines are prohibited.\n" +
+  //     "4. Weapons may only push, flip, drag, or throw opponents; cutting, smashing, fire, water, and electromagnetic weapons are prohibited.\n" +
+  //     "5. Each match lasts 3 minutes, with points awarded for pits, flips, and capture-the-flag actions.\n" +
+  //     "6. Referee decisions are final, and violation of safety or gameplay rules may result in disqualification.",
+  //   registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+  // },
+  // {
+  //   id: 11,
+  //   title: "RoboSoccer 2026",
+  //   date_and_time: {
+  //     start_date: "2082-10-16",
+  //     end_date: "2082-10-18",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/robosoccer.png",
+  //   registration: {
+  //     fee: "Rs 2500",
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 40,000 + ",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Ghanshyam Bhandari",
+  //       phone: "9864413534 ",
+  //     },
+  //   ],
+  //   description:
+  //     "RoboSoccer 2026 is a multi-robot competitive event organized under LOCUS 2026, where teams compete using manually controlled robots in a soccer-style arena. The event evaluates robot control, maneuverability, kicking, flipping, and strategic teamwork in a fast-paced match environment.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• 3 vs 3 robot soccer matches\n" +
+  //     "• Structured gameplay with regular time, extra time, and penalty shootouts\n" +
+  //     "• Emphasis on control, strategy, and fair play\n\n" +
+  //     "The competition is played on a carpeted field designed like a soccer pitch, using a standard-sized ball. Teams must design compact, lightweight robots that comply with strict electrical and mechanical safety standards.",
+  //   rules:
+  //     "1. A team can have a maximum of 4 members, and each team must deploy at least 3 robots.\n" +
+  //     "2. Maximum robot dimensions are 30cm x 30cm x 30cm, with a maximum weight of 4kg.\n" +
+  //     "3. Robots must be manually controlled, electrically powered, and use on-board power supplies not exceeding 12V DC.\n" +
+  //     "4. No weapons, wired power supplies, or ready-made toy cars are allowed.\n" +
+  //     "5. A goal is valid only when the ball completely crosses the goal line; pushing the opponent goalkeeper for scoring is a foul.\n" +
+  //     "6. Decisions of referees and organizers are final, and rule violations may result in disqualification.",
+  //   registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+  // },
+  // {
+  //   id: 12,
+  //   title: "RoboPop 2026",
+  //   date_and_time: {
+  //     start_date: "2082-10-16",
+  //     end_date: "2082-10-18",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/robopop.png",
+  //   registration: {
+  //     fee: "Rs 1000",
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 20,000 + ",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Ghanshyam Bhandari",
+  //       phone: "9864413534",
+  //     },
+  //   ],
+  //   description:
+  //     "RoboPop 2026 is an interactive robotics competition organized under LOCUS 2026, where teams compete using robots designed to pop balloons while protecting their own. The event follows a fast-paced, strategic best-of-three format and challenges teams on precision control, robot design, and tactical decision-making.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Balloon-popping combat-style robotics game\n" +
+  //     "• Best-of-three knockout matches with wildcard rounds\n" +
+  //     "• Unique scoring system based on balloon color and strategy\n\n" +
+  //     "Each match lasts up to 5 minutes per round, with points awarded or deducted based on balloons popped. Teams must first clear opponent-colored balloons before targeting the opponent’s Queen Balloons, making RoboPop a blend of speed, control, and strategic gameplay.",
+  //   rules:
+  //     "1. Teams must consist of 2–3 members and designate a captain for communication with referees.\n" +
+  //     "2. Robots must fit within 350mm x 350mm x 350mm dimensions and weigh no more than 7 kg.\n" +
+  //     "3. Maximum operating voltage is 24V; only approved battery types are allowed.\n" +
+  //     "4. Accessories are limited to balloon-popping mechanisms only; blades, fire, lasers, and damaging weapons are prohibited.\n" +
+  //     "5. Popping balloons during setup time or violating gameplay order results in disqualification.\n" +
+  //     "6. Organizer and referee decisions are final; safety inspections are mandatory before competition.",
+  //   registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+  // },
+  // {
+  //   id: 13,
+  //   title: "Robo Line Dash 2026",
+  //   date_and_time: {
+  //     start_date: "2082-10-16",
+  //     end_date: "2082-10-18",
+  //     time: "10 am onwards",
+  //   },
+  //   imgSrc: "/assets/events/robolinedash.png",
+  //   registration: {
+  //     fee: "Rs 1000",
+  //     button_text: "Register Now",
+  //   },
+  //   event_type: {
+  //     status: "Closed",
+  //     mode: "Offline",
+  //     category: "event",
+  //   },
+  //   prize: {
+  //     prizePool: "Prizepool : Rs 20,000 + ",
+  //     popularChoicePrize: "",
+  //   },
+  //   contacts: [
+  //     {
+  //       name: "Bishal Lamichhane",
+  //       phone: "9864511097",
+  //     },
+  //   ],
+  //   description:
+  //     "Robo Line Dash 2026 is an autonomous robotics competition under LOCUS 2026 where teams design a robot capable of following a black line through a maze and intelligently determining the shortest path. The challenge evaluates algorithm design, sensor integration, precision control, and optimization.\n\n" +
+  //     "Event Highlights:\n" +
+  //     "• Autonomous line-following and maze-solving challenge\n" +
+  //     "• Two-phase gameplay: Dry Run and Actual Run\n" +
+  //     "• Emphasis on shortest-path optimization and speed\n\n" +
+  //     "Robots first explore the maze during the Dry Run and store navigation data. In the Actual Run, they must traverse the maze using the optimal path in the shortest possible time while adhering strictly to safety and arena constraints.",
+  //   rules:
+  //     "1. Teams may consist of 1 to 4 members; only one member may handle the robot during gameplay.\n" +
+  //     "2. Robots must fit within 150mm x 150mm x 150mm dimensions and operate autonomously with on-board power not exceeding 16V.\n" +
+  //     "3. Robots must not damage, mark, or alter the maze; any such action results in immediate disqualification.\n" +
+  //     "4. The competition consists of a Dry Run (3 minutes) and an Actual Run (2 minutes 30 seconds); no restarts are allowed in the Actual Run.\n" +
+  //     "5. Laptops, wireless devices, and external communication are prohibited near the arena during runs.\n" +
+  //     "6. Judges’ and organizers’ decisions are final, and violations of rules may lead to penalties or disqualification.",
+  //   registration_link: "https://forms.gle/pZgSJnX9heftdAas8",
+  // }
 
+];
+
+export const communityOutreachData = [
+  {
+    id: 1,
+    title: "Donate for a Cause",
+    imgSrc: "/assets/events/four (3).png",
+    event_type: {
+      category: "Community Outreach",
+    },
+    description:
+      "LOCUS believes in giving back to society and standing together in times of need. Through its flood relief initiative, LOCUS organized a donation drive to support flood-affected communities in Rasuwa, Nuwakot, and Dhading. By collecting essential supplies, including food, hygiene products, medicines, and daily necessities, LOCUS aimed to provide meaningful support to families facing difficult circumstances. This initiative reflects our commitment to social responsibility, community solidarity, and making a positive difference beyond technology.",
+  },
 ];

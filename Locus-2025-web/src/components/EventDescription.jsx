@@ -130,7 +130,7 @@ const EventDescription = () => {
           </p>
           <Link
             to="/events"
-            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e879f9]/10 border border-[#e879f9]/40 text-[#e879f9] font-semibold rounded-lg hover:bg-[#c026d3] hover:text-white transition-all duration-300"
+            className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#e879f9]/10 border border-[#e879f9]/40 text-[#e879f9] font-semibold rounded-lg hover:bg-[#c026d3]/80 hover:text-white transition-all duration-300"
           >
             <ArrowLeft size={18} />
             <span>Back to Events</span>
@@ -163,7 +163,7 @@ const EventDescription = () => {
           <Link to="/events">
             <button
               type="button"
-              className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 bg-[#e879f9]/10 border border-[#e879f9]/40 text-[#e879f9] text-sm sm:text-base font-semibold rounded-lg hover:bg-[#c026d3] hover:text-white transition-all duration-300 hover:shadow-[0_0_14px_rgba(192,38,211,0.16)]"
+              className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 sm:py-2.5 bg-[#e879f9]/10 border border-[#e879f9]/40 text-[#e879f9] text-sm sm:text-base font-semibold rounded-lg hover:bg-[#c026d3]/80 hover:text-white transition-all duration-300 hover:shadow-[0_0_14px_rgba(192,38,211,0.16)]"
             >
               <ArrowLeft size={18} />
               <span>Back to Events</span>

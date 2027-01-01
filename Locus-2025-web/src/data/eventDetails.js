@@ -197,7 +197,7 @@ export const eventsData = [
        },
     imgSrc: "/assets/events/alumniconnect.png",
     registration: { fee: "TBA",
-       button_text: "Join Now"
+       button_text: "Register Now"
        },
     event_type: {
        status: "Opened",

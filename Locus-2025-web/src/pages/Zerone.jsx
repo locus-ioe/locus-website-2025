@@ -49,6 +49,8 @@ const highlightImages = [
   // { src: 'public/assets/zerone/Zeroneteam.png', alt: 'Locus Highlight 8' },
 ];
 function Zerone() {
+  const blogStatus = "Closed";       // "Coming Soon" | "Active" | "Closed"
+  const technicalStatus = "Closed";
   return (
     <div>
       <div className='w-full max-w-[1148px] mx-auto px-4 py-8'>
@@ -126,14 +128,14 @@ function Zerone() {
                 <div className='absolute bottom-4 left-4 right-4 flex justify-between items-center z-10'>
                   <span
                     className={`px-2 py-0 rounded-full text-xs font-small ${
-                      "Closed" === "Coming Soon"
+                      blogStatus === "Coming Soon"
                         ? "bg-yellow-100 text-yellow-600"
-                        : "Closed" === "Active"
+                        : blogStatus === "Active"
                         ? "bg-green-100 text-green-600"
                         : "bg-red-100 text-red-600"
                     }`}
                   >
-                    Closed
+                    {blogStatus}
                   </span>
                   <Link to='https://medium.com/zerone-magazine/tagged/blogging-competition'>
                     <button className='text-white px-4 py-1 rounded-lg text-sm hover:bg-fuchsia-600 transition-colors'>
@@ -161,14 +163,14 @@ function Zerone() {
                 <div className='absolute bottom-4 left-4 right-4 flex justify-between items-center z-10'>
                   <span
                     className={`px-2 py-0 rounded-full text-xs font-small ${
-                      "Closed" === "Coming Soon"
+                      technicalStatus === "Coming Soon"
                         ? "bg-yellow-100 text-yellow-600"
-                        : "Closed" === "Active"
+                        : technicalStatus === "Active"
                         ? "bg-green-100 text-green-600"
                         : "bg-red-100 text-red-600"
                     }`}
                   >
-                    Closed
+                    {technicalStatus}
                   </span>
                   <Link to='https://medium.com/zerone-magazine/tagged/technical-competition'>
                     <button className='text-white px-4 py-1 rounded-lg text-sm hover:bg-fuchsia-600 transition-colors'>

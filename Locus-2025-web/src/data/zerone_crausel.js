@@ -20,7 +20,7 @@ export const zerone_crausel_items = [
         id: 0,
         image: image2026,
         title: "2026",
-        link: "https://drive.google.com/drive/folders/1wKO6z4aLM-00L2uGyvWUTlLOSP3D2akv?usp=sharing",
+        link: "https://drive.google.com/file/d/103XuHg0STGZqLdXdL7FHNqK5PGmbOo1C/view?usp=sharing",
     },
     { 
         id: 1,

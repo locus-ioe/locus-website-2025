@@ -30,7 +30,7 @@
 
     "events": [
       { "name": "Code Jam Registration", "date": "Poush 1", "type": "registration", "status": "Coming Soon", "detaillink": "/event/code-jam-registration" },
-      { "name": "Hardware Fellowship", "date": "Poush 2-8", "type": "workshop", "status": "Coming Soon", "detaillink": "/event/hardware-fellowship" },
+      { "name": "Hardware Fellowship", "date": "Poush 2-3", "type": "workshop", "status": "Coming Soon", "detaillink": "/event/hardware-fellowship" },
       { "name": "Code Jam", "date": "Poush 9-12", "type": "competition", "status": "Coming Soon", "detaillink": "/event/code-jam" },
       { "name": "Girls Locus Cup", "date": "Poush 13-15", "type": "competition", "status": "Coming Soon", "detaillink": "/event/girls-locus-cup" },
       { "name": "Hack a Week", "date": "Poush 16-22", "type": "hackathon", "status": "Coming Soon", "detaillink": "/event/hack-a-week" },

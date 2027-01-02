@@ -12,8 +12,8 @@ export const eventsData = [
     title: "HARDWARE-FELLOWSHIP",
 
     date_and_time: {
-      start_date: "January 4, 2027",
-      end_date: "January 10, 2027",
+      start_date: "December 20, 2026",
+      end_date: "January 4, 2027",
       time: "Morning Shift: 7:00 AM – 9:00 AM | Evening Shift: 4:00 PM – 6:00 PM",
     },
 
@@ -22,6 +22,8 @@ export const eventsData = [
     registration: {
       fee: 800,
       button_text: "Register Now",
+      deadline_start: "December 20,2026",
+      deadline_end: "January 2, 2027",
     },
 
     event_type: {
@@ -68,7 +70,8 @@ export const eventsData = [
     registration: {
       fee: "Girls: Free | Boys: Rs. 500",
       button_text: "Registration Now",
-      deadline: "13th Poush, 2083",
+      deadline_start:"December 22, 2026",
+      deadline_end: "December 28, 2026",
     },
     event_type: {
       status: "Closed",
@@ -114,7 +117,8 @@ export const eventsData = [
     registration: {
       fee: "TBA",
       button_text: "Register Now",
-      deadline: "27th December, 2026",
+      deadline_start: "22 December 2026",
+      deadline_end: "27 December, 2026",
     },
     event_type: {
       status: "Closed",
@@ -158,7 +162,8 @@ export const eventsData = [
     registration: {
       fee: 0,
       button_text: "Register Now",
-      deadline: "6th January, 2027",
+      deadline_start: "December 25, 2026",
+      deadline_end: "January 6, 2027",
     },
     event_type:
     {
@@ -409,6 +414,8 @@ export const eventsData = [
     registration: {
       fee: "300 per person",
       button_text: "Closed",
+      deadline_start: "8 December, 2026",
+      deadline_end: "16 December, 2026",
     },
     event_type: {
       status: "Closed",
@@ -578,6 +585,8 @@ export const eventsData = [
     registration: {
       fee: 250,
       button_text: "Register 250/-",
+      deadline_start: "9 July, 2026",
+      deadline_end: "14 July, 2026"
     },
     event_type: {
       status: "Closed",
@@ -632,6 +641,8 @@ export const eventsData = [
     registration: {
       fee: 150,
       button_text: "Register 150/-",
+      deadline_start: "2 August, 2026",
+      deadline_end: "9 August, 2026",
     },
     event_type: {
       status: "Closed",

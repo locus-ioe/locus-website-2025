@@ -19,6 +19,21 @@ const parseEventDate = (dateString) => {
   const cleanedDate = trimmed.replace(/(\d+)(st|nd|rd|th)/i, "$1");
   return new Date(cleanedDate).getTime();
 };
+const getEventStatus = (event) => {
+  const manualStatus = event.event_type?.status;
+  const now = Date.now();
+  const start = parseEventDate(event.registration?.deadline_start);
+  const end = parseEventDate(event.registration?.deadline_end);
+
+  if (now < start) return "Coming Soon";
+
+  if (!Number.isNaN(end)) {
+    const deadline = new Date(end).setHours(23, 59, 59, 999); // open until end of that day
+    return now <= deadline ? "Opened" : "Closed";
+  }
+
+  return manualStatus; // no usable deadline, so keep the status from your data
+};
 
 const getImageUrl = (url) => {
   if (!url) return url;
@@ -67,7 +82,12 @@ const getStatusBadgeClasses = (status) => {
  */
 const EventCardsGrid = ({ events = [], numEventsToShow = events.length, eventOrder = [] }) => {
   const eventsToDisplay = useMemo(() => {
-    const sorted = [...events].sort((a, b) => {
+  const withStatus = events.map((event) => ({
+  ...event,
+  event_type: { ...event.event_type, status: getEventStatus(event) },
+}));
+
+const sorted = withStatus.sort((a, b) => {
       const priorityA = getStatusPriority(a.event_type?.status);
       const priorityB = getStatusPriority(b.event_type?.status);
 
